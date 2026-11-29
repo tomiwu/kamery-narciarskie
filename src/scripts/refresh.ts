@@ -1,183 +1,135 @@
 import {
 	DEFAULT_REFRESH_PERIOD_MS,
-	rectIntersectsViewport,
 	shouldRefresh,
 	snapshotSrc,
 } from "../lib/refresh.js";
 
-type TileState = {
+type Tile = {
+	article: HTMLElement;
+	img: HTMLImageElement;
 	baseUrl: string;
 	visible: boolean;
-	lastOkMs: number;
-	hadSuccessfulLoad: boolean;
-	brokenHidden: boolean;
-	brokenRevealed: boolean;
-	img: HTMLImageElement;
-	article: HTMLElement;
+	lastMs: number;
+	loaded: boolean;
+	failed: boolean;
 };
 
 const UNAVAILABLE_TEXT = "Obraz niedostępny";
 
-function replaceWithUnavailable(box: HTMLElement): void {
-	box.replaceChildren();
-	const div = document.createElement("div");
-	div.className = "tile__placeholder";
-	div.textContent = UNAVAILABLE_TEXT;
-	box.appendChild(div);
-}
-
-function updateHiddenFooter(hiddenCount: number): void {
+export function setupRefresh(periodMs = DEFAULT_REFRESH_PERIOD_MS): void {
 	const row = document.getElementById("hidden-cameras-row");
 	const countEl = document.getElementById("hidden-cameras-count");
-	const btn = document.getElementById("show-hidden-btn");
-	if (!row || !countEl || !btn) {
-		return;
-	}
-	if (hiddenCount > 0) {
-		row.hidden = false;
-		btn.hidden = false;
-		countEl.textContent = String(hiddenCount);
-	} else {
-		row.hidden = true;
-		btn.hidden = true;
-	}
-}
+	const showBtn = document.getElementById("show-hidden-btn");
+	const tiles: Tile[] = [];
+	let hiddenCount = 0;
 
-export function setupRefresh(periodMs = DEFAULT_REFRESH_PERIOD_MS): void {
-	const hiddenTiles = new Set<TileState>();
-
-	function hideBrokenTile(state: TileState): void {
-		if (state.brokenHidden) {
+	function setFooter(count: number): void {
+		if (!row || !countEl || !showBtn) {
 			return;
 		}
-		state.brokenHidden = true;
-		state.article.hidden = true;
-		hiddenTiles.add(state);
-		updateHiddenFooter(hiddenTiles.size);
+		const show = count > 0;
+		row.hidden = !show;
+		showBtn.hidden = !show;
+		if (show) {
+			countEl.textContent = String(count);
+		}
 	}
 
-	function refreshTile(state: TileState, nowMs: number): void {
-		if (state.brokenHidden || state.brokenRevealed || !state.baseUrl) {
+	function hideTile(tile: Tile): void {
+		if (tile.failed) {
 			return;
 		}
-		const url = snapshotSrc(state.baseUrl, nowMs, periodMs);
+		tile.failed = true;
+		tile.article.hidden = true;
+		hiddenCount += 1;
+		setFooter(hiddenCount);
+	}
+
+	function refreshTile(tile: Tile, nowMs: number): void {
+		if (tile.failed) {
+			return;
+		}
+		tile.lastMs = nowMs;
+		const url = snapshotSrc(tile.baseUrl, nowMs, periodMs);
 		const probe = new Image();
 		probe.referrerPolicy = "no-referrer";
 		probe.onload = () => {
-			state.img.src = url;
-			state.lastOkMs = nowMs;
-			state.hadSuccessfulLoad = true;
+			tile.loaded = true;
+			tile.img.src = url;
 		};
 		probe.onerror = () => {
-			if (!state.hadSuccessfulLoad) {
-				hideBrokenTile(state);
+			if (!tile.loaded) {
+				hideTile(tile);
 			}
 		};
 		probe.src = url;
 	}
 
-	const tiles = document.querySelectorAll<HTMLElement>(
-		"article.tile[data-snapshot-url]",
-	);
-	const states: TileState[] = [];
 	const nowMs = Date.now();
-
-	for (const article of tiles) {
-		const baseUrl = article.getAttribute("data-snapshot-url");
-		const img = article.querySelector<HTMLImageElement>("img");
-		if (!baseUrl || !img) {
+	for (const article of document.querySelectorAll<HTMLElement>(
+		"article.tile[data-snapshot-url]",
+	)) {
+		const baseUrl = article.dataset.snapshotUrl;
+		const img = article.querySelector("img");
+		if (!baseUrl || !(img instanceof HTMLImageElement)) {
 			continue;
 		}
-		const state: TileState = {
+		const tile: Tile = {
+			article,
+			img,
 			baseUrl,
 			visible: false,
-			lastOkMs: nowMs,
-			hadSuccessfulLoad: false,
-			brokenHidden: false,
-			brokenRevealed: false,
-			img,
-			article,
+			lastMs: nowMs,
+			loaded: false,
+			failed: false,
 		};
-
 		img.addEventListener("load", () => {
-			state.hadSuccessfulLoad = true;
-			state.lastOkMs = Date.now();
+			tile.loaded = true;
+			tile.lastMs = Date.now();
 		});
-
 		img.addEventListener("error", () => {
-			if (!state.hadSuccessfulLoad) {
-				hideBrokenTile(state);
+			if (!tile.loaded) {
+				hideTile(tile);
 			}
 		});
-
 		if (img.complete && img.naturalWidth > 0) {
-			state.hadSuccessfulLoad = true;
-			state.lastOkMs = nowMs;
+			tile.loaded = true;
 		} else if (img.complete && img.naturalWidth === 0) {
-			hideBrokenTile(state);
+			hideTile(tile);
 		}
-
-		states.push(state);
+		tiles.push(tile);
 	}
 
-	const refreshDue = (now: number) => {
+	const refreshDue = (now: number): void => {
 		const documentHidden = document.visibilityState !== "visible";
-		for (const state of states) {
+		for (const tile of tiles) {
 			if (
 				shouldRefresh({
-					visible: state.visible,
+					visible: tile.visible,
 					documentHidden,
-					lastMs: state.lastOkMs,
+					lastMs: tile.lastMs,
 					nowMs: now,
 					periodMs,
 				})
 			) {
-				refreshTile(state, now);
+				refreshTile(tile, now);
 			}
 		}
 	};
 
-	const syncVisible = (state: TileState): void => {
-		const rect = state.article.getBoundingClientRect();
-		state.visible = rectIntersectsViewport(
-			rect,
-			window.innerWidth,
-			document.documentElement.clientHeight,
-		);
-	};
-
-	const observer = new IntersectionObserver(
-		(entries) => {
-			for (const entry of entries) {
-				const article = entry.target as HTMLElement;
-				const state = states.find((s) => s.article === article);
-				if (state) {
-					state.visible = entry.isIntersecting;
-				}
+	const observer = new IntersectionObserver((entries) => {
+		for (const entry of entries) {
+			const tile = tiles.find((item) => item.article === entry.target);
+			if (tile) {
+				tile.visible = entry.isIntersecting;
 			}
-		},
-		{ rootMargin: "0px", threshold: 0 },
-	);
-
-	for (const state of states) {
-		observer.observe(state.article);
-		syncVisible(state);
+		}
+	});
+	for (const tile of tiles) {
+		observer.observe(tile.article);
 	}
 
-	window.addEventListener(
-		"scroll",
-		() => {
-			for (const state of states) {
-				syncVisible(state);
-			}
-		},
-		{ passive: true },
-	);
-
 	window.setInterval(() => {
-		if (document.visibilityState !== "visible") {
-			return;
-		}
 		refreshDue(Date.now());
 	}, 1_000);
 
@@ -187,17 +139,22 @@ export function setupRefresh(periodMs = DEFAULT_REFRESH_PERIOD_MS): void {
 		}
 	});
 
-	const showBtn = document.getElementById("show-hidden-btn");
 	showBtn?.addEventListener("click", () => {
-		for (const state of hiddenTiles) {
-			state.brokenRevealed = true;
-			state.article.hidden = false;
-			const box = state.article.querySelector(".tile__image-box");
-			if (box) {
-				replaceWithUnavailable(box as HTMLElement);
+		for (const tile of tiles) {
+			if (!tile.failed) {
+				continue;
 			}
+			tile.article.hidden = false;
+			const box = tile.article.querySelector(".tile__image-box");
+			if (!(box instanceof HTMLElement)) {
+				continue;
+			}
+			const note = document.createElement("div");
+			note.className = "tile__placeholder";
+			note.textContent = UNAVAILABLE_TEXT;
+			box.replaceChildren(note);
 		}
-		hiddenTiles.clear();
-		updateHiddenFooter(0);
+		hiddenCount = 0;
+		setFooter(0);
 	});
 }

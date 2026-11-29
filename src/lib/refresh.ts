@@ -18,30 +18,10 @@ export type ShouldRefreshInput = {
 	periodMs: number;
 };
 
-export type ViewRect = {
-	top: number;
-	bottom: number;
-	left: number;
-	right: number;
-};
-
-export function rectIntersectsViewport(
-	rect: ViewRect,
-	viewportWidth: number,
-	viewportHeight: number,
-): boolean {
-	return (
-		rect.bottom > 0 &&
-		rect.top < viewportHeight &&
-		rect.right > 0 &&
-		rect.left < viewportWidth
-	);
-}
-
 export function shouldRefresh(input: ShouldRefreshInput): boolean {
-	const { visible, documentHidden, lastMs, nowMs, periodMs } = input;
-	if (!visible || documentHidden) {
-		return false;
-	}
-	return nowMs - lastMs >= periodMs;
+	return (
+		input.visible &&
+		!input.documentHidden &&
+		input.nowMs - input.lastMs >= input.periodMs
+	);
 }

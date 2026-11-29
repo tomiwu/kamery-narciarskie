@@ -1,10 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import {
-	rectIntersectsViewport,
-	shouldRefresh,
-	snapshotSrc,
-} from "./refresh.js";
+import { shouldRefresh, snapshotSrc } from "./refresh.js";
 
 describe("snapshotSrc", () => {
 	it("adds _t from floor(nowMs / periodMs)", () => {
@@ -34,28 +30,6 @@ describe("snapshotSrc", () => {
 		expect(snapshotSrc("https://kamery.test/a.jpg", 359_999)).toBe(
 			"https://kamery.test/a.jpg?_t=2",
 		);
-	});
-});
-
-describe("rectIntersectsViewport", () => {
-	it("returns false when the element is above the viewport", () => {
-		expect(
-			rectIntersectsViewport(
-				{ top: -100, bottom: -20, left: 0, right: 100 },
-				800,
-				600,
-			),
-		).toBe(false);
-	});
-
-	it("returns true when the element overlaps the viewport", () => {
-		expect(
-			rectIntersectsViewport(
-				{ top: 50, bottom: 200, left: 10, right: 300 },
-				800,
-				600,
-			),
-		).toBe(true);
 	});
 });
 
