@@ -50,7 +50,7 @@
 		"provider": "holidayinfo",
 		"sourceUrl": "https://kamery.test/cz/delta",
 		"resortUrl": null,
-		"snapshotUrl": "https://kamery.test/cz/delta.jpg",
+		"snapshotUrl": null,
 		"live": null,
 		"verified": false
 	}

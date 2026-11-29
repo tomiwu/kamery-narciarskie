@@ -1,0 +1,49 @@
+---
+import type { Camera } from "../lib/cameras";
+import { countryLabel, providerLabel } from "../lib/cameras";
+
+interface Props {
+	camera: Camera;
+}
+
+const { camera } = Astro.props;
+const provider = providerLabel(camera.provider);
+const country = countryLabel(camera.country);
+const imageAlt = `${camera.resort} – ${camera.camera}`;
+---
+
+<article data-camera-id={camera.id} class="tile">
+	<div class="tile__image-box">
+		{
+			camera.snapshotUrl ? (
+				<img
+					src={camera.snapshotUrl}
+					alt={imageAlt}
+					loading="lazy"
+					decoding="async"
+					referrerpolicy="no-referrer"
+					width="640"
+					height="360"
+				/>
+			) : (
+				<div class="tile__placeholder">
+					Brak zdjęcia – kliknij, aby zobaczyć na żywo
+				</div>
+			)
+		}
+	</div>
+	<h2>{camera.resort}</h2>
+	<p class="tile__camera">{camera.camera}</p>
+	<p class="tile__meta">
+		{camera.region} · {country}
+	</p>
+	<p class="tile__source">
+		<a
+			href={camera.sourceUrl}
+			target="_blank"
+			rel="noopener noreferrer"
+		>
+			Źródło: {provider}
+		</a>
+	</p>
+</article>

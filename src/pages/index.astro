@@ -1,8 +1,9 @@
 ---
-import { loadCameras } from "../lib/cameras";
+import Tile from "../components/Tile.astro";
+import { groupForGrid, loadCameras } from "../lib/cameras";
 
 const dataPath = process.env.CAMERAS_DATA ?? "data/cameras.json";
-const cameras = loadCameras(dataPath);
+const cameras = groupForGrid(loadCameras(dataPath));
 ---
 
 <html lang="pl">
@@ -11,9 +12,132 @@ const cameras = loadCameras(dataPath);
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<title>Kamery narciarskie</title>
 		<link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} />
+		<style>
+			:root {
+				color-scheme: dark;
+			}
+
+			body {
+				margin: 0;
+				padding: 1rem;
+				font-family:
+					system-ui,
+					-apple-system,
+					"Segoe UI",
+					Roboto,
+					"Helvetica Neue",
+					Arial,
+					sans-serif;
+				background: #121418;
+				color: #e8eaed;
+			}
+
+			header {
+				margin-bottom: 1.5rem;
+			}
+
+			h1 {
+				margin: 0 0 0.25rem;
+				font-size: 1.5rem;
+				font-weight: 600;
+			}
+
+			.camera-count {
+				margin: 0;
+				color: #9aa0a6;
+				font-size: 0.95rem;
+			}
+
+			.grid {
+				display: grid;
+				grid-template-columns: 1fr;
+				gap: 1rem;
+			}
+
+			@media (min-width: 600px) {
+				.grid {
+					grid-template-columns: repeat(2, 1fr);
+				}
+			}
+
+			@media (min-width: 1000px) {
+				.grid {
+					grid-template-columns: repeat(3, 1fr);
+				}
+			}
+
+			@media (min-width: 1400px) {
+				.grid {
+					grid-template-columns: repeat(4, 1fr);
+				}
+			}
+
+			:global(.tile) {
+				background: #1e2228;
+				border-radius: 8px;
+				overflow: hidden;
+			}
+
+			:global(.tile__image-box) {
+				aspect-ratio: 16 / 9;
+				background: #2a2f36;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				overflow: hidden;
+			}
+
+			:global(.tile__image-box img) {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+
+			:global(.tile__placeholder) {
+				padding: 1rem;
+				text-align: center;
+				font-size: 0.875rem;
+				color: #9aa0a6;
+				line-height: 1.4;
+			}
+
+			:global(.tile h2) {
+				margin: 0.75rem 1rem 0.25rem;
+				font-size: 1.1rem;
+				font-weight: 600;
+			}
+
+			:global(.tile__camera) {
+				margin: 0 1rem 0.25rem;
+				font-size: 0.95rem;
+			}
+
+			:global(.tile__meta) {
+				margin: 0 1rem 0.5rem;
+				font-size: 0.85rem;
+				color: #9aa0a6;
+			}
+
+			:global(.tile__source) {
+				margin: 0 1rem 0.75rem;
+				font-size: 0.85rem;
+			}
+
+			:global(.tile__source a) {
+				color: #8ab4f8;
+			}
+		</style>
 	</head>
 	<body>
-		<h1>Kamery narciarskie</h1>
-		<p>Kamer: {cameras.length}</p>
+		<header>
+			<h1>Kamery narciarskie</h1>
+			<p class="camera-count">Kamer: {cameras.length}</p>
+		</header>
+		<div class="grid">
+			{cameras.map((camera) => (
+				<Tile camera={camera} />
+			))}
+		</div>
 	</body>
 </html>
