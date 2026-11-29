@@ -18,6 +18,29 @@ function formatAjvErrors(errors: ErrorObject[] | null | undefined): string {
 		.join("; ");
 }
 
+const FORBIDDEN_CAMERA_WORDS =
+	/\b(slope|station|view|top|bottom|valley|summit)\b/i;
+
+export function forbiddenEnglishCameraWord(cameraName: string): string | null {
+	const match = cameraName.match(FORBIDDEN_CAMERA_WORDS);
+	return match ? match[0].toLowerCase() : null;
+}
+
+export function validateCameraNamesLanguage(
+	cameras: Camera[],
+): ValidationResult {
+	for (const entry of cameras) {
+		const word = forbiddenEnglishCameraWord(entry.camera);
+		if (word) {
+			return {
+				ok: false,
+				message: `Camera name has English word "${word}" (id ${entry.id}): ${entry.camera}`,
+			};
+		}
+	}
+	return { ok: true, cameras };
+}
+
 export function validateCameraList(
 	data: unknown,
 	validate: ValidateFunction,
@@ -33,5 +56,5 @@ export function validateCameraList(
 		}
 		seen.add(camera.id);
 	}
-	return { ok: true, cameras };
+	return validateCameraNamesLanguage(cameras);
 }

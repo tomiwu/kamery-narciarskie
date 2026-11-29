@@ -15,6 +15,7 @@ const ajv = new Ajv2020({ allErrors: true });
 addFormats(ajv);
 const validate = ajv.compile(schema);
 
+// Includes schema, unique ids, and Polish camera names (no forbidden English words).
 const result = validateCameraList(rawData, validate);
 
 if (!result.ok) {
