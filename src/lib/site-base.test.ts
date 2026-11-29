@@ -1,5 +1,6 @@
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 
 const demoBase = "/kamery-narciarskie-demo/";
@@ -15,19 +16,35 @@ function assetUrls(html: string): string[] {
 	return urls;
 }
 
+function isAbsoluteAssetUrl(url: string): boolean {
+	return (
+		url.startsWith("http://") ||
+		url.startsWith("https://") ||
+		url.startsWith("//")
+	);
+}
+
+function relativeAssetUsesBase(url: string, base: string): boolean {
+	const prefix = base.endsWith("/") ? base.slice(0, -1) : base;
+	return url === prefix || url.startsWith(`${prefix}/`);
+}
+
+/**
+ * Vitest sets BASE_URL. Vite then prefers it over SITE_BASE during `astro build`.
+ * Do not spread process.env into the child build.
+ */
 function demoBuildEnv(): NodeJS.ProcessEnv {
-	const env: NodeJS.ProcessEnv = {
-		...process.env,
+	return {
+		PATH: process.env.PATH ?? "",
+		HOME: process.env.HOME ?? "",
 		SITE_URL: "https://tomiwu.github.io",
 		SITE_BASE: demoBase,
+		CAMERAS_DATA: resolve("e2e/fixtures/cameras.json"),
 	};
-	// Vitest sets BASE_URL. Vite then uses that value for import.meta.env.BASE_URL.
-	delete env.BASE_URL;
-	return env;
 }
 
 describe("SITE_BASE build", () => {
-	it("prefixes every asset URL in dist/index.html", () => {
+	it("prefixes every relative asset URL in dist/index.html", () => {
 		const build = spawnSync("npm", ["run", "build"], {
 			env: demoBuildEnv(),
 			encoding: "utf8",
@@ -37,7 +54,10 @@ describe("SITE_BASE build", () => {
 		const urls = assetUrls(html);
 		expect(urls.length).toBeGreaterThan(0);
 		for (const url of urls) {
-			expect(url.startsWith(demoBase)).toBe(true);
+			if (isAbsoluteAssetUrl(url)) {
+				continue;
+			}
+			expect(relativeAssetUsesBase(url, demoBase)).toBe(true);
 		}
 	});
 });
