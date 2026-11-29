@@ -15,7 +15,8 @@
 		"check:links": "tsx scripts/check-links.ts",
 		"build": "astro build",
 		"test:e2e": "playwright test",
-		"serve": "serve dist -l tcp://0.0.0.0:4321"
+		"serve": "tsx scripts/serve.ts",
+		"start": "npm run build && npm run serve"
 	},
 	"dependencies": {
 		"astro": "7.4.13"
