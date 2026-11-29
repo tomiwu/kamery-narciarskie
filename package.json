@@ -12,6 +12,7 @@
 		"typecheck": "astro check",
 		"test": "vitest run --coverage",
 		"check:data": "tsx scripts/check-data.ts",
+		"check:links": "tsx scripts/check-links.ts",
 		"build": "astro build",
 		"test:e2e": "playwright test",
 		"serve": "serve dist -l tcp://0.0.0.0:4321"
