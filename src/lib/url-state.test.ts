@@ -14,11 +14,20 @@ describe("parseFilterUrl", () => {
 		);
 	});
 
-	it("ignores unknown country values", () => {
-		expect(parseFilterUrl("?kraj=DE&q=x")).toEqual({
+	it("ignores unknown country and ulubione values", () => {
+		expect(parseFilterUrl("?kraj=DE&q=x&ulubione=true&region=")).toEqual({
 			country: "all",
 			region: "",
 			query: "x",
+			onlyFavourites: false,
+		});
+	});
+
+	it("reads a query that has no leading question mark", () => {
+		expect(parseFilterUrl("kraj=CZ&q=pec")).toEqual({
+			country: "CZ",
+			region: "",
+			query: "pec",
 			onlyFavourites: false,
 		});
 	});
@@ -39,15 +48,11 @@ describe("buildFilterSearch", () => {
 			country: "PL" as const,
 			region: "Beskid Żywiecki",
 			query: "szczyrk",
-			onlyFavourites: false,
+			onlyFavourites: true,
 		};
-		const parsed = parseFilterUrl(buildFilterSearch(state));
-		expect(parsed).toEqual({
-			country: "PL",
-			region: "Beskid Żywiecki",
-			query: "szczyrk",
-			onlyFavourites: false,
-		});
+		const search = buildFilterSearch(state);
+		expect(search).toContain("ulubione=1");
+		expect(parseFilterUrl(search)).toEqual(state);
 	});
 
 	it("omits default values", () => {

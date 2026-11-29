@@ -2,7 +2,6 @@ import type { Camera } from "../lib/cameras.js";
 import {
 	filterCameras,
 	type FilterCountry,
-	type FilterOptions,
 	regionValidForCountry,
 	regionsFor,
 } from "../lib/filter.js";
@@ -13,60 +12,32 @@ import {
 	type FilterUrlState,
 } from "../lib/url-state.js";
 
-type CameraIndexRow = Pick<
+type CameraRow = Pick<
 	Camera,
 	"id" | "country" | "region" | "resort" | "camera"
 >;
 
-interface GridFiltersDom {
-	countryButtons: NodeListOf<HTMLButtonElement>;
-	regionSelect: HTMLSelectElement;
-	searchInput: HTMLInputElement;
-	countEl: HTMLElement;
-	emptyState: HTMLElement;
-	clearButton: HTMLButtonElement;
-	tiles: NodeListOf<HTMLElement>;
-}
-
-function readCameraIndex(): CameraIndexRow[] {
-	const node = document.getElementById("camera-index");
-	if (!node?.textContent) {
+function readCameraIndex(): CameraRow[] {
+	const text = document.getElementById("camera-index")?.textContent;
+	if (!text) {
 		return [];
 	}
-	return JSON.parse(node.textContent) as CameraIndexRow[];
+	return JSON.parse(text) as CameraRow[];
 }
 
-function optionsFromState(
-	state: FilterUrlState,
-	favourites: ReadonlySet<string>,
-): FilterOptions {
-	return {
-		country: state.country,
-		region: state.region,
-		query: state.query,
-		onlyFavourites: state.onlyFavourites,
-		favourites,
-	};
-}
-
-function setCountryButtonState(
-	buttons: NodeListOf<HTMLButtonElement>,
-	country: FilterCountry,
-): void {
-	for (const button of buttons) {
-		const value = button.dataset.country ?? "all";
-		const pressed = value === country || (value === "all" && country === "all");
-		button.setAttribute("aria-pressed", pressed ? "true" : "false");
+function countryFromButton(button: HTMLButtonElement): FilterCountry {
+	const value = button.dataset.country;
+	if (value === "PL" || value === "SK" || value === "CZ") {
+		return value;
 	}
+	return "all";
 }
 
-function fillRegionOptions(
+function fillRegionSelect(
 	select: HTMLSelectElement,
-	cameras: CameraIndexRow[],
-	country: FilterCountry,
+	regions: readonly string[],
 	selected: string,
 ): void {
-	const regions = regionsFor(cameras as Camera[], country);
 	select.replaceChildren();
 	const allOption = document.createElement("option");
 	allOption.value = "";
@@ -78,122 +49,90 @@ function fillRegionOptions(
 		option.textContent = region;
 		select.append(option);
 	}
-	select.value = regionValidForCountry(cameras as Camera[], country, selected)
-		? selected
-		: "";
-}
-
-function visibleIds(
-	cameras: CameraIndexRow[],
-	options: FilterOptions,
-): Set<string> {
-	return new Set(filterCameras(cameras as Camera[], options).map((c) => c.id));
-}
-
-function applyFilters(
-	dom: GridFiltersDom,
-	cameras: CameraIndexRow[],
-	state: FilterUrlState,
-): void {
-	const favourites = new Set<string>();
-	const options = optionsFromState(state, favourites);
-	const ids = visibleIds(cameras, options);
-
-	for (const tile of dom.tiles) {
-		const id = tile.dataset.cameraId;
-		if (id && ids.has(id)) {
-			tile.removeAttribute("hidden");
-		} else {
-			tile.setAttribute("hidden", "");
-		}
-	}
-
-	const shown = ids.size;
-	const total = cameras.length;
-	dom.countEl.textContent = `Kamer: ${shown} / ${total}`;
-	dom.emptyState.hidden = shown > 0;
-	setCountryButtonState(dom.countryButtons, state.country);
-	fillRegionOptions(dom.regionSelect, cameras, state.country, state.region);
-
-	const search = buildFilterSearch(state);
-	const path = `${window.location.pathname}${search}${window.location.hash}`;
-	history.replaceState(null, "", path);
-}
-
-function readFormState(
-	dom: GridFiltersDom,
-	country: FilterCountry,
-): FilterUrlState {
-	return {
-		country,
-		region: dom.regionSelect.value,
-		query: dom.searchInput.value,
-		onlyFavourites: false,
-	};
-}
-
-function countryFromButton(button: HTMLButtonElement): FilterCountry {
-	const value = button.dataset.country ?? "all";
-	return value === "all" ? "all" : (value as FilterCountry);
-}
-
-function activeCountry(dom: GridFiltersDom): FilterCountry {
-	const pressed = [...dom.countryButtons].find(
-		(b) => b.getAttribute("aria-pressed") === "true",
-	);
-	return pressed ? countryFromButton(pressed) : "all";
+	select.value = regions.includes(selected) ? selected : "";
 }
 
 function initGridFilters(): void {
 	const cameras = readCameraIndex();
-	const dom: GridFiltersDom = {
-		countryButtons: document.querySelectorAll("[data-filter-country]"),
-		regionSelect: document.querySelector("#filter-region") as HTMLSelectElement,
-		searchInput: document.querySelector("#filter-search") as HTMLInputElement,
-		countEl: document.querySelector("#camera-count") as HTMLElement,
-		emptyState: document.querySelector("#filter-empty") as HTMLElement,
-		clearButton: document.querySelector("#filter-clear") as HTMLButtonElement,
-		tiles: document.querySelectorAll("article[data-camera-id]"),
+	const countryButtons = document.querySelectorAll<HTMLButtonElement>(
+		"[data-filter-country]",
+	);
+	const regionSelect = document.querySelector(
+		"#filter-region",
+	) as HTMLSelectElement;
+	const searchInput = document.querySelector(
+		"#filter-search",
+	) as HTMLInputElement;
+	const countEl = document.querySelector("#camera-count") as HTMLElement;
+	const emptyState = document.querySelector("#filter-empty") as HTMLElement;
+	const clearButton = document.querySelector(
+		"#filter-clear",
+	) as HTMLButtonElement;
+	const tiles = document.querySelectorAll<HTMLElement>(
+		"article[data-camera-id]",
+	);
+
+	let state: FilterUrlState = parseFilterUrl(window.location.search);
+
+	const render = (): void => {
+		if (!regionValidForCountry(cameras, state.country, state.region)) {
+			state = { ...state, region: "" };
+		}
+
+		const visible = new Set(
+			filterCameras(cameras, {
+				...state,
+				favourites: new Set<string>(),
+			}).map((camera) => camera.id),
+		);
+
+		for (const tile of tiles) {
+			tile.hidden = !visible.has(tile.dataset.cameraId ?? "");
+		}
+
+		countEl.textContent = `Kamer: ${visible.size} / ${cameras.length}`;
+		emptyState.hidden = visible.size > 0;
+
+		for (const button of countryButtons) {
+			const pressed = countryFromButton(button) === state.country;
+			button.setAttribute("aria-pressed", pressed ? "true" : "false");
+		}
+
+		fillRegionSelect(
+			regionSelect,
+			regionsFor(cameras, state.country),
+			state.region,
+		);
+
+		const search = buildFilterSearch(state);
+		const path = `${window.location.pathname}${search}${window.location.hash}`;
+		history.replaceState(null, "", path);
 	};
 
-	let state = parseFilterUrl(window.location.search);
-	if (
-		!regionValidForCountry(cameras as Camera[], state.country, state.region)
-	) {
-		state = { ...state, region: "" };
-	}
+	searchInput.value = state.query;
+	render();
 
-	dom.searchInput.value = state.query;
-	setCountryButtonState(dom.countryButtons, state.country);
-	fillRegionOptions(dom.regionSelect, cameras, state.country, state.region);
-	dom.regionSelect.value = state.region;
-	applyFilters(dom, cameras, state);
-
-	for (const button of dom.countryButtons) {
+	for (const button of countryButtons) {
 		button.addEventListener("click", () => {
-			const country = countryFromButton(button);
-			const next = readFormState(dom, country);
-			if (!regionValidForCountry(cameras as Camera[], country, next.region)) {
-				next.region = "";
-				dom.regionSelect.value = "";
-			}
-			applyFilters(dom, cameras, next);
+			state = { ...state, country: countryFromButton(button) };
+			render();
 		});
 	}
 
-	dom.regionSelect.addEventListener("change", () => {
-		applyFilters(dom, cameras, readFormState(dom, activeCountry(dom)));
+	regionSelect.addEventListener("change", () => {
+		state = { ...state, region: regionSelect.value };
+		render();
 	});
 
-	dom.searchInput.addEventListener("input", () => {
-		applyFilters(dom, cameras, readFormState(dom, activeCountry(dom)));
+	searchInput.addEventListener("input", () => {
+		state = { ...state, query: searchInput.value };
+		render();
 	});
 
-	dom.clearButton.addEventListener("click", () => {
-		const cleared = defaultFilterUrlState();
-		dom.searchInput.value = "";
-		dom.regionSelect.value = "";
-		applyFilters(dom, cameras, cleared);
+	clearButton.addEventListener("click", () => {
+		state = defaultFilterUrlState();
+		searchInput.value = "";
+		render();
 	});
 }
 

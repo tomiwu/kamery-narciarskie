@@ -1,7 +1,4 @@
-import type { Country } from "./cameras.js";
 import type { FilterCountry } from "./filter.js";
-
-const COUNTRIES = new Set<Country>(["PL", "SK", "CZ"]);
 
 export interface FilterUrlState {
 	country: FilterCountry;
@@ -10,22 +7,22 @@ export interface FilterUrlState {
 	onlyFavourites: boolean;
 }
 
-export const defaultFilterUrlState = (): FilterUrlState => ({
-	country: "all",
-	region: "",
-	query: "",
-	onlyFavourites: false,
-});
+export function defaultFilterUrlState(): FilterUrlState {
+	return {
+		country: "all",
+		region: "",
+		query: "",
+		onlyFavourites: false,
+	};
+}
 
 export function parseFilterUrl(search: string): FilterUrlState {
-	const params = new URLSearchParams(
-		search.startsWith("?") ? search.slice(1) : search,
-	);
+	const params = new URLSearchParams(search);
 	const state = defaultFilterUrlState();
 
 	const kraj = params.get("kraj");
-	if (kraj !== null && COUNTRIES.has(kraj as Country)) {
-		state.country = kraj as Country;
+	if (kraj === "PL" || kraj === "SK" || kraj === "CZ") {
+		state.country = kraj;
 	}
 
 	const region = params.get("region");

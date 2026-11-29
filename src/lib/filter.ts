@@ -1,6 +1,14 @@
-import type { Camera, Country } from "./cameras.js";
+import type { Country } from "./cameras.js";
 
 export type FilterCountry = Country | "all";
+
+type FilterableCamera = {
+	id: string;
+	country: Country;
+	region: string;
+	resort: string;
+	camera: string;
+};
 
 export interface FilterOptions {
 	country: FilterCountry;
@@ -20,21 +28,20 @@ export function foldForSearch(text: string): string {
 		.toLowerCase();
 }
 
-function matchesQuery(camera: Camera, query: string): boolean {
-	const folded = foldForSearch(query);
-	if (folded.length === 0) {
+function matchesQuery(camera: FilterableCamera, foldedQuery: string): boolean {
+	if (foldedQuery.length === 0) {
 		return true;
 	}
-	const haystack = [camera.resort, camera.camera, camera.region].map(
-		foldForSearch,
+	return [camera.resort, camera.camera, camera.region].some((part) =>
+		foldForSearch(part).includes(foldedQuery),
 	);
-	return haystack.some((part) => part.includes(folded));
 }
 
-export function filterCameras(
-	cameras: Camera[],
+export function filterCameras<T extends FilterableCamera>(
+	cameras: readonly T[],
 	options: FilterOptions,
-): Camera[] {
+): T[] {
+	const foldedQuery = foldForSearch(options.query);
 	return cameras.filter((camera) => {
 		if (options.onlyFavourites && !options.favourites.has(camera.id)) {
 			return false;
@@ -45,15 +52,12 @@ export function filterCameras(
 		if (options.region.length > 0 && camera.region !== options.region) {
 			return false;
 		}
-		if (!matchesQuery(camera, options.query)) {
-			return false;
-		}
-		return true;
+		return matchesQuery(camera, foldedQuery);
 	});
 }
 
 export function regionsFor(
-	cameras: Camera[],
+	cameras: readonly { country: Country; region: string }[],
 	country: FilterCountry,
 ): string[] {
 	const set = new Set<string>();
@@ -66,7 +70,7 @@ export function regionsFor(
 }
 
 export function regionValidForCountry(
-	cameras: Camera[],
+	cameras: readonly { country: Country; region: string }[],
 	country: FilterCountry,
 	region: string,
 ): boolean {
