@@ -42,6 +42,19 @@
 		"verified": true
 	},
 	{
+		"id": "pl-e2e-broken",
+		"resort": "E2E Broken",
+		"camera": "Dead snapshot",
+		"country": "PL",
+		"region": "Beskid Żywiecki",
+		"provider": "webcamera-pl",
+		"sourceUrl": "https://kamery.test/pl/broken",
+		"resortUrl": null,
+		"snapshotUrl": "https://kamery.test/pl/broken.jpg",
+		"live": null,
+		"verified": false
+	},
+	{
 		"id": "pl-e2e-alpha",
 		"resort": "E2E Alpha",
 		"camera": "Slope view",

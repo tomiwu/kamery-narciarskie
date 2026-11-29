@@ -72,6 +72,37 @@ const cameras = groupForGrid(loadCameras(dataPath));
 					grid-template-columns: repeat(4, 1fr);
 				}
 			}
+
+			.page-footer {
+				margin-top: 2rem;
+				padding-top: 1rem;
+				border-top: 1px solid #2a2f36;
+				font-size: 0.9rem;
+				color: #9aa0a6;
+			}
+
+			.hidden-cameras {
+				margin: 0 0 0.5rem;
+			}
+
+			.page-footer button {
+				font: inherit;
+				color: #e8eaed;
+				background: #2a2f36;
+				border: 1px solid #3c4043;
+				border-radius: 6px;
+				padding: 0.4rem 0.75rem;
+				cursor: pointer;
+			}
+
+			.page-footer button:hover {
+				background: #353a40;
+			}
+
+			.page-footer button[hidden],
+			.hidden-cameras[hidden] {
+				display: none;
+			}
 		</style>
 	</head>
 	<body>
@@ -84,5 +115,17 @@ const cameras = groupForGrid(loadCameras(dataPath));
 				<Tile camera={camera} />
 			))}
 		</div>
+		<footer class="page-footer">
+			<p id="hidden-cameras-row" class="hidden-cameras" hidden>
+				Ukryte kamery: <span id="hidden-cameras-count">0</span>
+			</p>
+			<button type="button" id="show-hidden-btn" hidden>
+				Pokaż ukryte
+			</button>
+		</footer>
+		<script>
+			import { setupRefresh } from "../scripts/refresh";
+			setupRefresh();
+		</script>
 	</body>
 </html>

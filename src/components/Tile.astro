@@ -11,7 +11,11 @@ const provider = providerLabel(camera.provider);
 const imageAlt = `${camera.resort} – ${camera.camera}`;
 ---
 
-<article data-camera-id={camera.id} class="tile">
+<article
+	data-camera-id={camera.id}
+	class="tile"
+	data-snapshot-url={camera.snapshotUrl ?? undefined}
+>
 	<div class="tile__image-box">
 		{
 			camera.snapshotUrl ? (
@@ -44,6 +48,10 @@ const imageAlt = `${camera.resort} – ${camera.camera}`;
 </article>
 
 <style>
+	.tile[hidden] {
+		display: none;
+	}
+
 	.tile {
 		background: #1e2228;
 		border-radius: 8px;
@@ -66,7 +74,7 @@ const imageAlt = `${camera.resort} – ${camera.camera}`;
 		display: block;
 	}
 
-	.tile__placeholder {
+	:global(.tile__placeholder) {
 		padding: 1rem;
 		text-align: center;
 		font-size: 0.875rem;

@@ -2,6 +2,7 @@ import { expect, test } from "./network-guard";
 
 const expectedTileOrder = [
 	"pl-e2e-alpha",
+	"pl-e2e-broken",
 	"pl-e2e-beta",
 	"sk-e2e-gamma",
 	"cz-e2e-delta",
@@ -10,14 +11,14 @@ const expectedTileOrder = [
 test("shows title and camera count", async ({ page }) => {
 	await page.goto("/");
 	await expect(page.locator("h1")).toHaveText("Kamery narciarskie");
-	await expect(page.getByText("Kamer: 4")).toBeVisible();
+	await expect(page.getByText("Kamer: 5")).toBeVisible();
 });
 
 test("grid tiles order, source links and images", async ({ page }) => {
 	await page.goto("/");
 
 	const tiles = page.locator("article[data-camera-id]");
-	await expect(tiles).toHaveCount(4);
+	await expect(tiles).toHaveCount(5);
 
 	const ids = await tiles.evaluateAll((nodes) =>
 		nodes.map((n) => n.getAttribute("data-camera-id")),
@@ -31,7 +32,7 @@ test("grid tiles order, source links and images", async ({ page }) => {
 	}
 
 	const images = page.locator("article img");
-	await expect(images).toHaveCount(3);
+	await expect(images).toHaveCount(4);
 	for (const img of await images.all()) {
 		await expect(img).toHaveAttribute("loading", "lazy");
 		await expect(img).toHaveAttribute("referrerpolicy", "no-referrer");
@@ -44,7 +45,8 @@ test("grid tiles order, source links and images", async ({ page }) => {
 
 test("grid column layout", async ({ page, viewport }) => {
 	await page.goto("/");
-	const tiles = page.locator("article[data-camera-id]");
+	await expect(page.locator('[data-camera-id="pl-e2e-broken"]')).toBeHidden();
+	const tiles = page.locator("article.tile:not([hidden])");
 	await expect(tiles).toHaveCount(4);
 
 	const boxes = await tiles.evaluateAll((nodes) =>
