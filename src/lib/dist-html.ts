@@ -39,7 +39,8 @@ export function everyRelativeAssetUsesBase(
 		if (
 			path.startsWith("http://") ||
 			path.startsWith("https://") ||
-			path.startsWith("//")
+			path.startsWith("//") ||
+			path.startsWith("#")
 		) {
 			continue;
 		}

@@ -5,19 +5,20 @@ const expectedTileOrder = [
 	"pl-e2e-beta",
 	"sk-e2e-gamma",
 	"cz-e2e-delta",
+	"cz-e2e-echo",
 ];
 
 test("shows title and camera count", async ({ page }) => {
 	await page.goto("/");
 	await expect(page.locator("h1")).toHaveText("Kamery narciarskie");
-	await expect(page.getByText("Kamer: 4")).toBeVisible();
+	await expect(page.getByText("Kamer: 5")).toBeVisible();
 });
 
 test("grid tiles order, source links and images", async ({ page }) => {
 	await page.goto("/");
 
 	const tiles = page.locator("article[data-camera-id]");
-	await expect(tiles).toHaveCount(4);
+	await expect(tiles).toHaveCount(5);
 
 	const ids = await tiles.evaluateAll((nodes) =>
 		nodes.map((n) => n.getAttribute("data-camera-id")),
@@ -45,7 +46,7 @@ test("grid tiles order, source links and images", async ({ page }) => {
 test("grid column layout", async ({ page, viewport }) => {
 	await page.goto("/");
 	const tiles = page.locator("article[data-camera-id]");
-	await expect(tiles).toHaveCount(4);
+	await expect(tiles).toHaveCount(5);
 
 	const boxes = await tiles.evaluateAll((nodes) =>
 		nodes.map((n) => Math.round(n.getBoundingClientRect().x)),
