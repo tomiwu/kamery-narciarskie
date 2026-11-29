@@ -116,7 +116,7 @@ const CURSOR_READY = cursorKeyReady();
 // AGENT_PRIMARY=cursor (kamery-narciarskie, 2026-11-29): the Cursor CLI is the only agent.
 // Claude stays out (weekly limit). The reviewer uses CURSOR_REVIEW_MODEL, a different model.
 const CURSOR_ONLY = process.env.AGENT_PRIMARY === "cursor" && CURSOR_READY;
-const CURSOR_REVIEW_MODEL = process.env.CURSOR_REVIEW_MODEL ?? "gpt-5.3-codex";
+const CURSOR_REVIEW_MODEL = process.env.CURSOR_REVIEW_MODEL ?? "grok-4.7-high";
 if (process.env.AGENT_PRIMARY === "cursor" && !CURSOR_READY)
   throw new Error("AGENT_PRIMARY=cursor needs CURSOR_API_KEY in .sandcastle/.env and CURSOR_FALLBACK not 0.");
 const LABELS = CURSOR_ONLY
