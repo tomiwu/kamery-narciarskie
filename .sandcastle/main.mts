@@ -113,10 +113,18 @@ function cursorKeyReady(): boolean {
   return value.length > 0 || Boolean(process.env.CURSOR_API_KEY);
 }
 const CURSOR_READY = cursorKeyReady();
-const LABELS = [
-  ...MODELS.map((m) => `Claude Code (${m})`),
-  ...(CURSOR_READY ? [`Cursor CLI (${CURSOR_MODEL})`] : []),
-];
+// AGENT_PRIMARY=cursor (kamery-narciarskie, 2026-11-29): the Cursor CLI is the only agent.
+// Claude stays out (weekly limit). The reviewer uses CURSOR_REVIEW_MODEL, a different model.
+const CURSOR_ONLY = process.env.AGENT_PRIMARY === "cursor" && CURSOR_READY;
+const CURSOR_REVIEW_MODEL = process.env.CURSOR_REVIEW_MODEL ?? "gpt-5.3-codex";
+if (process.env.AGENT_PRIMARY === "cursor" && !CURSOR_READY)
+  throw new Error("AGENT_PRIMARY=cursor needs CURSOR_API_KEY in .sandcastle/.env and CURSOR_FALLBACK not 0.");
+const LABELS = CURSOR_ONLY
+  ? [`Cursor CLI (${CURSOR_MODEL})`]
+  : [
+      ...MODELS.map((m) => `Claude Code (${m})`),
+      ...(CURSOR_READY ? [`Cursor CLI (${CURSOR_MODEL})`] : []),
+    ];
 console.log(
   CURSOR_READY
     ? `Agent chain: ${LABELS.join(" -> ")}. A Claude limit changes to the Cursor CLI until the reset.`
@@ -218,7 +226,9 @@ async function runPhase(
     const onCursor = !isClaudeLabel(label);
     const effort = effortFor(phaseOfName(name, checkLog));
     const model = onCursor
-      ? CURSOR_MODEL
+      ? CURSOR_ONLY && name === "reviewer"
+        ? CURSOR_REVIEW_MODEL
+        : CURSOR_MODEL
       : name === "reviewer"
         ? REVIEW_MODEL
         : MODELS[agentIndex];
@@ -790,8 +800,8 @@ async function giveUp(issueNumber: number, text: string, pr?: string) {
 }
 
 async function mainLoop(): Promise<void> {
-  console.log(`Agent: Claude Code (${CLAUDE_MODEL})`);
-  console.log(`Review model: ${REVIEW_MODEL}`);
+  console.log(CURSOR_ONLY ? `Agent: Cursor CLI (${CURSOR_MODEL})` : `Agent: Claude Code (${CLAUDE_MODEL})`);
+  console.log(`Review model: ${CURSOR_ONLY ? `Cursor CLI (${CURSOR_REVIEW_MODEL})` : REVIEW_MODEL}`);
   console.log(`Base branch: ${BASE_BRANCH}`);
   console.log(`AUTO_MERGE is ignored: this loop never merges.`);
   let idlePosted = false;

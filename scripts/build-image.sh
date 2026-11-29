@@ -13,4 +13,4 @@ podman build -t "$IMAGE" \
   --build-arg AGENT_UID="$(id -u)" --build-arg AGENT_GID="$(id -g)" \
   -f .sandcastle/Containerfile .sandcastle
 podman run --rm --entrypoint sh "$IMAGE" \
-  -c 'touch /tmp/smoke && node -v && claude --version && gh --version | head -1 && ls /ms-playwright'
+  -c 'touch /tmp/smoke && node -v && claude --version && agent --version && gh --version | head -1 && ls /ms-playwright'
