@@ -5,6 +5,14 @@ import { groupForGrid, loadCameras } from "../lib/cameras";
 
 const dataPath = process.env.CAMERAS_DATA ?? "data/cameras.json";
 const cameras = groupForGrid(loadCameras(dataPath));
+const cameraIndex = cameras.map((camera) => ({
+	id: camera.id,
+	country: camera.country,
+	region: camera.region,
+	resort: camera.resort,
+	camera: camera.camera,
+}));
+const cameraIndexJson = JSON.stringify(cameraIndex);
 ---
 
 <html lang="pl">
@@ -38,15 +46,92 @@ const cameras = groupForGrid(loadCameras(dataPath));
 			}
 
 			h1 {
-				margin: 0 0 0.25rem;
+				margin: 0 0 0.75rem;
 				font-size: 1.5rem;
 				font-weight: 600;
+			}
+
+			.filters {
+				display: flex;
+				flex-direction: column;
+				gap: 0.75rem;
+				margin-bottom: 0.75rem;
+			}
+
+			.country-control {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.35rem;
+			}
+
+			.country-control button {
+				flex: 1 1 auto;
+				min-width: 5.5rem;
+				padding: 0.45rem 0.75rem;
+				border: 1px solid #3c4043;
+				border-radius: 6px;
+				background: #1e2228;
+				color: #e8eaed;
+				font: inherit;
+				cursor: pointer;
+			}
+
+			.country-control button[aria-pressed="true"] {
+				background: #394457;
+				border-color: #8ab4f8;
+			}
+
+			.filters-row {
+				display: flex;
+				flex-direction: column;
+				gap: 0.5rem;
+			}
+
+			@media (min-width: 600px) {
+				.filters-row {
+					flex-direction: row;
+					align-items: center;
+				}
+
+				.filters-row select,
+				.filters-row input {
+					flex: 1 1 0;
+				}
+			}
+
+			.filters select,
+			.filters input[type="search"] {
+				padding: 0.5rem 0.65rem;
+				border: 1px solid #3c4043;
+				border-radius: 6px;
+				background: #1e2228;
+				color: #e8eaed;
+				font: inherit;
+				width: 100%;
+				box-sizing: border-box;
 			}
 
 			.camera-count {
 				margin: 0;
 				color: #9aa0a6;
 				font-size: 0.95rem;
+			}
+
+			.empty-state {
+				margin: 2rem 0;
+				text-align: center;
+				color: #9aa0a6;
+			}
+
+			.empty-state button {
+				margin-top: 0.75rem;
+				padding: 0.5rem 1rem;
+				border: 1px solid #3c4043;
+				border-radius: 6px;
+				background: #1e2228;
+				color: #e8eaed;
+				font: inherit;
+				cursor: pointer;
 			}
 
 			.grid {
@@ -77,12 +162,43 @@ const cameras = groupForGrid(loadCameras(dataPath));
 	<body>
 		<header>
 			<h1>Kamery narciarskie</h1>
-			<p class="camera-count">Kamer: {cameras.length}</p>
+			<div class="filters">
+				<div class="country-control" role="group" aria-label="Kraj">
+					<button type="button" data-filter-country data-country="all" aria-pressed="true">
+						Wszystkie
+					</button>
+					<button type="button" data-filter-country data-country="PL" aria-pressed="false">
+						Polska
+					</button>
+					<button type="button" data-filter-country data-country="SK" aria-pressed="false">
+						Słowacja
+					</button>
+					<button type="button" data-filter-country data-country="CZ" aria-pressed="false">
+						Czechy
+					</button>
+				</div>
+				<div class="filters-row">
+					<select id="filter-region" aria-label="Region"></select>
+					<input
+						id="filter-search"
+						type="search"
+						placeholder="Szukaj ośrodka lub kamery"
+						autocomplete="off"
+					/>
+				</div>
+			</div>
+			<p class="camera-count" id="camera-count">Kamer: {cameras.length} / {cameras.length}</p>
 		</header>
+		<div class="empty-state" id="filter-empty" hidden>
+			<p>Brak kamer dla tych filtrów.</p>
+			<button type="button" id="filter-clear">Wyczyść filtry</button>
+		</div>
 		<div class="grid">
 			{cameras.map((camera) => (
 				<Tile camera={camera} />
 			))}
 		</div>
+		<script id="camera-index" type="application/json" set:html={cameraIndexJson} />
+		<script src="../scripts/grid-filters.ts"></script>
 	</body>
 </html>

@@ -42,6 +42,19 @@
 		"verified": true
 	},
 	{
+		"id": "pl-e2e-bialka",
+		"resort": "Białka",
+		"camera": "Stacja",
+		"country": "PL",
+		"region": "Tatry",
+		"provider": "webcamera-pl",
+		"sourceUrl": "https://kamery.test/pl/bialka",
+		"resortUrl": null,
+		"snapshotUrl": "https://kamery.test/pl/bialka.jpg",
+		"live": null,
+		"verified": true
+	},
+	{
 		"id": "pl-e2e-alpha",
 		"resort": "E2E Alpha",
 		"camera": "Slope view",
