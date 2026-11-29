@@ -21,8 +21,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check:links
-        env:
-          GH_TOKEN: ${{ github.token }}
       - name: Open issues for dead cameras
         env:
           GH_TOKEN: ${{ github.token }}

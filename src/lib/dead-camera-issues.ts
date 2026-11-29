@@ -4,7 +4,6 @@ export function deadCameraIssueTitle(cameraId: string): string {
 	return `Dead camera: ${cameraId}`;
 }
 
-/** One row per camera id that still needs a GitHub issue. */
 export function camerasNeedingNewIssues(
 	dead: DeadLink[],
 	openIssueTitles: readonly string[],
@@ -61,4 +60,34 @@ export function groupDeadLinksByCameraId(
 		groups.set(row.id, list);
 	}
 	return groups;
+}
+
+const GH_OPEN_ISSUE_LIMIT = "1000";
+
+export function ghIssueListArgs(): string[] {
+	return [
+		"issue",
+		"list",
+		"--state",
+		"open",
+		"--limit",
+		GH_OPEN_ISSUE_LIMIT,
+		"--json",
+		"title",
+		"--jq",
+		".[].title",
+	];
+}
+
+export function ghIssueCreateArgs(title: string, body: string): string[] {
+	return [
+		"issue",
+		"create",
+		"--title",
+		title,
+		"--body",
+		body,
+		"--label",
+		"dead-camera",
+	];
 }

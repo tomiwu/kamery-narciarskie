@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+
 import { describe, expect, it, vi } from "vitest";
 
 import type { Camera } from "./cameras.js";
@@ -107,11 +109,13 @@ describe("checkCameraLinks", () => {
 			retryDelayMs: 50,
 		});
 
-		await vi.advanceTimersByTimeAsync(500);
-		const dead = await promise;
-		vi.useRealTimers();
-
-		expect(dead).toHaveLength(0);
+		try {
+			await vi.advanceTimersByTimeAsync(500);
+			const dead = await promise;
+			expect(dead).toHaveLength(0);
+		} finally {
+			vi.useRealTimers();
+		}
 	});
 
 	it("never runs more than 8 fetches at the same time", async () => {
@@ -199,5 +203,38 @@ describe("checkCameraLinks", () => {
 			retryDelayMs: 1,
 		});
 		expect(dead[0]?.reason).toContain("missing");
+	});
+
+	it("cancels the response body after the headers", async () => {
+		let cancels = 0;
+		const fetchFn = vi.fn(async () => {
+			const stream = new ReadableStream({
+				start(controller) {
+					controller.enqueue(new Uint8Array([1, 2, 3]));
+				},
+				cancel() {
+					cancels += 1;
+				},
+			});
+			return new Response(stream, {
+				status: 200,
+				headers: { "content-type": "image/jpeg" },
+			});
+		});
+
+		const dead = await checkCameraLinks([baseCamera], fetchFn, {
+			timeoutMs: 5_000,
+			retryDelayMs: 1,
+		});
+		expect(dead).toHaveLength(0);
+		expect(cancels).toBe(2);
+	});
+
+	it("ignores the link report file", () => {
+		const gitignore = readFileSync(
+			new URL("../../.gitignore", import.meta.url),
+			"utf8",
+		);
+		expect(gitignore.split("\n")).toContain("link-report.json");
 	});
 });

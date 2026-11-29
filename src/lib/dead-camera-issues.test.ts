@@ -5,6 +5,8 @@ import {
 	camerasNeedingNewIssues,
 	deadCameraIssueTitle,
 	formatDeadCameraIssueBody,
+	ghIssueCreateArgs,
+	ghIssueListArgs,
 	groupDeadLinksByCameraId,
 } from "./dead-camera-issues.js";
 
@@ -72,5 +74,35 @@ describe("camerasNeedingNewIssues", () => {
 		const groups = groupDeadLinksByCameraId(dead);
 		expect(groups.get("pl-dead-one")).toHaveLength(1);
 		expect(groups.get("pl-dead-two")).toHaveLength(1);
+	});
+});
+
+describe("gh issue commands", () => {
+	it("lists open issues past the default limit of 30", () => {
+		expect(ghIssueListArgs()).toEqual([
+			"issue",
+			"list",
+			"--state",
+			"open",
+			"--limit",
+			"1000",
+			"--json",
+			"title",
+			"--jq",
+			".[].title",
+		]);
+	});
+
+	it("creates one issue with the dead-camera label and no Sandcastle label", () => {
+		expect(ghIssueCreateArgs("Dead camera: pl-1", "Resort: A")).toEqual([
+			"issue",
+			"create",
+			"--title",
+			"Dead camera: pl-1",
+			"--body",
+			"Resort: A",
+			"--label",
+			"dead-camera",
+		]);
 	});
 });

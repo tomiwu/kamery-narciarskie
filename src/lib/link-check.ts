@@ -62,12 +62,14 @@ function sourceFailureReason(response: Response): string | null {
 	return null;
 }
 
-async function fetchOnce(
-	fetchFn: InjectFetch,
-	url: string,
-	signal: AbortSignal,
-): Promise<Response> {
-	return fetchFn(url, { method: "GET", signal });
+function deadLink(job: UrlJob, reason: string): DeadLink {
+	return {
+		id: job.camera.id,
+		resort: job.camera.resort,
+		camera: job.camera.camera,
+		url: job.url,
+		reason,
+	};
 }
 
 async function checkUrl(
@@ -78,6 +80,7 @@ async function checkUrl(
 ): Promise<DeadLink | null> {
 	const pickReason =
 		job.kind === "snapshot" ? snapshotFailureReason : sourceFailureReason;
+	let reason = "request failed or timed out";
 
 	for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
 		if (attempt > 0) {
@@ -87,37 +90,24 @@ async function checkUrl(
 		const controller = new AbortController();
 		const timeout = setTimeout(() => controller.abort(), timeoutMs);
 		try {
-			const response = await fetchOnce(fetchFn, job.url, controller.signal);
-			clearTimeout(timeout);
-			const reason = pickReason(response);
+			const response = await fetchFn(job.url, {
+				method: "GET",
+				signal: controller.signal,
+			});
+			const failure = pickReason(response);
 			await discardBody(response);
-			if (reason === null) {
+			if (failure === null) {
 				return null;
 			}
-			if (attempt === MAX_ATTEMPTS - 1) {
-				return {
-					id: job.camera.id,
-					resort: job.camera.resort,
-					camera: job.camera.camera,
-					url: job.url,
-					reason,
-				};
-			}
+			reason = failure;
 		} catch {
+			reason = "request failed or timed out";
+		} finally {
 			clearTimeout(timeout);
-			if (attempt === MAX_ATTEMPTS - 1) {
-				return {
-					id: job.camera.id,
-					resort: job.camera.resort,
-					camera: job.camera.camera,
-					url: job.url,
-					reason: "request failed or timed out",
-				};
-			}
 		}
 	}
 
-	return null;
+	return deadLink(job, reason);
 }
 
 async function runWithConcurrency<T, R>(
