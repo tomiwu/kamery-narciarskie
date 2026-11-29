@@ -68,45 +68,31 @@ const COUNTRY_ORDER: Record<Country, number> = {
 	CZ: 2,
 };
 
+const COUNTRY_LABELS = {
+	PL: "Polska",
+	SK: "Słowacja",
+	CZ: "Czechy",
+} as const satisfies Record<Country, string>;
+
+const PROVIDER_LABELS = {
+	"webcamera-pl": "WebCamera.pl",
+	topr: "TOPR",
+	tmr: "TMR",
+	zivekamery: "ŽiveKamery.sk",
+	holidayinfo: "Holidayinfo",
+	dolnimorava: "Dolní Morava",
+	infoo: "infoo.net",
+	youtube: "YouTube",
+	hvfree: "hvfree.net",
+	resort: "Strona ośrodka",
+} as const satisfies Record<Provider, string>;
+
 export function countryLabel(country: Country): string {
-	switch (country) {
-		case "PL":
-			return "Polska";
-		case "SK":
-			return "Słowacja";
-		case "CZ":
-			return "Czechy";
-	}
+	return COUNTRY_LABELS[country];
 }
 
 export function providerLabel(provider: Provider): string {
-	switch (provider) {
-		case "webcamera-pl":
-			return "WebCamera.pl";
-		case "topr":
-			return "TOPR";
-		case "tmr":
-			return "TMR";
-		case "zivekamery":
-			return "ŽiveKamery.sk";
-		case "holidayinfo":
-			return "Holidayinfo";
-		case "dolnimorava":
-			return "Dolní Morava";
-		case "infoo":
-			return "infoo.net";
-		case "youtube":
-			return "YouTube";
-		case "hvfree":
-			return "hvfree.net";
-		case "resort":
-			return "Strona ośrodka";
-	}
-}
-
-function regionOrder(region: Region): number {
-	const index = REGIONS.indexOf(region);
-	return index === -1 ? REGIONS.length : index;
+	return PROVIDER_LABELS[provider];
 }
 
 function compareText(a: string, b: string): number {
@@ -119,7 +105,7 @@ export function groupForGrid(cameras: Camera[]): Camera[] {
 		if (byCountry !== 0) {
 			return byCountry;
 		}
-		const byRegion = regionOrder(a.region) - regionOrder(b.region);
+		const byRegion = REGIONS.indexOf(a.region) - REGIONS.indexOf(b.region);
 		if (byRegion !== 0) {
 			return byRegion;
 		}

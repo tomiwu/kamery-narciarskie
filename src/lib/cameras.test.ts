@@ -142,4 +142,29 @@ describe("groupForGrid", () => {
 		const sorted = groupForGrid(unsorted);
 		expect(sorted.map((c) => c.id)).toEqual(["pl-1", "pl-3", "pl-2"]);
 	});
+
+	it("sorts resort and camera names in Polish letter order", () => {
+		const unsorted = [
+			camera({
+				id: "pl-2",
+				resort: "Świeradów",
+				camera: "Szczyt",
+				region: "Karkonosze",
+			}),
+			camera({
+				id: "pl-1",
+				resort: "Szklarska",
+				camera: "Środek",
+				region: "Karkonosze",
+			}),
+			camera({
+				id: "pl-3",
+				resort: "Szklarska",
+				camera: "Szczyt",
+				region: "Karkonosze",
+			}),
+		];
+		const sorted = groupForGrid(unsorted);
+		expect(sorted.map((c) => c.id)).toEqual(["pl-3", "pl-1", "pl-2"]);
+	});
 });

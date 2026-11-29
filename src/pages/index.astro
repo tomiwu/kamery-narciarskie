@@ -1,4 +1,5 @@
 ---
+// biome-ignore lint/correctness/noUnusedImports: The template uses this component.
 import Tile from "../components/Tile.astro";
 import { groupForGrid, loadCameras } from "../lib/cameras";
 
@@ -70,62 +71,6 @@ const cameras = groupForGrid(loadCameras(dataPath));
 				.grid {
 					grid-template-columns: repeat(4, 1fr);
 				}
-			}
-
-			:global(.tile) {
-				background: #1e2228;
-				border-radius: 8px;
-				overflow: hidden;
-			}
-
-			:global(.tile__image-box) {
-				aspect-ratio: 16 / 9;
-				background: #2a2f36;
-				display: flex;
-				align-items: center;
-				justify-content: center;
-				overflow: hidden;
-			}
-
-			:global(.tile__image-box img) {
-				width: 100%;
-				height: 100%;
-				object-fit: cover;
-				display: block;
-			}
-
-			:global(.tile__placeholder) {
-				padding: 1rem;
-				text-align: center;
-				font-size: 0.875rem;
-				color: #9aa0a6;
-				line-height: 1.4;
-			}
-
-			:global(.tile h2) {
-				margin: 0.75rem 1rem 0.25rem;
-				font-size: 1.1rem;
-				font-weight: 600;
-			}
-
-			:global(.tile__camera) {
-				margin: 0 1rem 0.25rem;
-				font-size: 0.95rem;
-			}
-
-			:global(.tile__meta) {
-				margin: 0 1rem 0.5rem;
-				font-size: 0.85rem;
-				color: #9aa0a6;
-			}
-
-			:global(.tile__source) {
-				margin: 0 1rem 0.75rem;
-				font-size: 0.85rem;
-			}
-
-			:global(.tile__source a) {
-				color: #8ab4f8;
 			}
 		</style>
 	</head>
