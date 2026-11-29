@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 import type { ValidateFunction } from "ajv";
 
 import type { Camera } from "./cameras.js";
-import { checkUniqueIds, validateCameraList } from "./validate-cameras.js";
+import { validateCameraList } from "./validate-cameras.js";
 
 const schema = JSON.parse(
 	readFileSync("data/cameras.schema.json", "utf8"),
@@ -52,10 +52,6 @@ describe("validateCameraList", () => {
 		}
 	});
 
-	it("returns null when ids are unique", () => {
-		expect(checkUniqueIds([baseCamera])).toBeNull();
-	});
-
 	it("formats ajv errors at the root and without a message", () => {
 		const validate = Object.assign(() => false, {
 			errors: [{ instancePath: "", message: undefined }],
@@ -76,13 +72,19 @@ describe("validateCameraList", () => {
 		}
 	});
 
-	it("rejects a duplicate id", () => {
+	it("rejects a copy of the data with a duplicate id", () => {
 		const validate = createValidator();
-		const second = { ...baseCamera, camera: "Other view" };
-		const result = validateCameraList([baseCamera, second], validate);
-		expect(result.ok).toBe(false);
-		if (!result.ok) {
-			expect(result.message).toMatch(/Duplicate camera id/);
+		const data = JSON.parse(
+			readFileSync("data/cameras.json", "utf8"),
+		) as Camera[];
+		const first = data[0];
+		if (!first) {
+			throw new Error("Camera file is empty.");
 		}
+		const result = validateCameraList([...data, first], validate);
+		expect(result).toEqual({
+			ok: false,
+			message: `Duplicate camera id: ${first.id}`,
+		});
 	});
 });
