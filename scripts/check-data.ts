@@ -1,7 +1,7 @@
-import Ajv2020 from "ajv/dist/2020.js";
-import addFormats from "ajv-formats";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import Ajv2020 from "ajv/dist/2020.js";
+import addFormats from "ajv-formats";
 
 import { validateCameraList } from "../src/lib/validate-cameras.js";
 
@@ -15,7 +15,6 @@ const ajv = new Ajv2020({ allErrors: true });
 addFormats(ajv);
 const validate = ajv.compile(schema);
 
-// Includes schema, unique ids, and Polish camera names (no forbidden English words).
 const result = validateCameraList(rawData, validate);
 
 if (!result.ok) {

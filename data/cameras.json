@@ -113,7 +113,7 @@
 	{
 		"id": "cz-holidayinfo-2105",
 		"resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
-		"camera": "Pec pod Sněžkou – Zahrádky / okolica Śnieżki (kamera 2105)",
+		"camera": "Pec pod Sněžkou – Zahrádky / okolica Sněžki (kamera 2105)",
 		"country": "CZ",
 		"region": "Karkonosze",
 		"provider": "holidayinfo",
@@ -309,7 +309,7 @@
 	{
 		"id": "cz-spindl-official-overview",
 		"resort": "Špindlerův Mlýn",
-		"camera": "Oficjalny przegląd webcamów Špindlerův Mlýn (Medvědín, Svatý Petr, Hromovka, Horní Mísečky, Na Pláni i inne)",
+		"camera": "Oficjalny przegląd kamer Špindlerův Mlýn (Medvědín, Svatý Petr, Hromovka, Horní Mísečky, Na Pláni i inne)",
 		"country": "CZ",
 		"region": "Karkonosze",
 		"provider": "holidayinfo",
@@ -468,7 +468,7 @@
 	{
 		"id": "pl-webcamera-masterski-tylicz",
 		"resort": "Master-Ski Tylicz",
-		"camera": "Master – Ski Tylicz",
+		"camera": "Master-Ski Tylicz",
 		"country": "PL",
 		"region": "Beskid Sądecki",
 		"provider": "webcamera-pl",
@@ -888,7 +888,7 @@
 	{
 		"id": "pl-webcamera-swieradow",
 		"resort": "Ski & Sun Świeradów-Zdrój",
-		"camera": "Ski & Sun Świeradów – Zdrój",
+		"camera": "Ski & Sun Świeradów-Zdrój",
 		"country": "PL",
 		"region": "Góry Izerskie",
 		"provider": "webcamera-pl",
@@ -905,7 +905,7 @@
 	{
 		"id": "pl-webcamera-swieradow-2",
 		"resort": "Ski & Sun Świeradów-Zdrój",
-		"camera": "Ski & Sun Świeradów – Zdrój 2",
+		"camera": "Ski & Sun Świeradów-Zdrój 2",
 		"country": "PL",
 		"region": "Góry Izerskie",
 		"provider": "webcamera-pl",
@@ -1090,7 +1090,7 @@
 	{
 		"id": "pl-webcamera-karpacz-bialyjar-2",
 		"resort": "Karpacz Biały Jar (Winterpol)",
-		"camera": "Biały Jar – orczyk",
+		"camera": "Biały Jar – wyciąg taśmowy",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "webcamera-pl",
@@ -1171,7 +1171,7 @@
 	{
 		"id": "pl-karpacz-infoo-ac3adeac",
 		"resort": "Karpacz Ski Arena",
-		"camera": "Orczyk",
+		"camera": "Wyciąg taśmowy",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "infoo",
@@ -1336,7 +1336,7 @@
 	{
 		"id": "pl-webcamera-czarnagora",
 		"resort": "Czarna Góra Resort, Sienna",
-		"camera": "Czarna Góra – ośrodek",
+		"camera": "Czarna Góra Resort",
 		"country": "PL",
 		"region": "Masyw Śnieżnika",
 		"provider": "webcamera-pl",
@@ -1353,7 +1353,7 @@
 	{
 		"id": "pl-webcamera-czorsztyn-ski",
 		"resort": "Czorsztyn-Ski, Kluszkowce",
-		"camera": "Czorsztyn – Ski",
+		"camera": "Czorsztyn-Ski",
 		"country": "PL",
 		"region": "Pieniny",
 		"provider": "webcamera-pl",
@@ -1370,7 +1370,7 @@
 	{
 		"id": "pl-webcamera-czorsztyn-ski-2",
 		"resort": "Czorsztyn-Ski, Kluszkowce",
-		"camera": "Czorsztyn – Ski 2",
+		"camera": "Czorsztyn-Ski 2",
 		"country": "PL",
 		"region": "Pieniny",
 		"provider": "webcamera-pl",
@@ -1814,7 +1814,7 @@
 	{
 		"id": "pl-webcamera-rusinski-2",
 		"resort": "Rusiń-Ski, Bukowina Tatrzańska",
-		"camera": "Rusiń – Ski 2",
+		"camera": "Rusiń-Ski 2",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1844,7 +1844,7 @@
 	{
 		"id": "pl-topr-dch2",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Chochołowska Dolina II – widok na Kominiarski Wierch",
+		"camera": "Dolina Chochołowska II – widok na Kominiarski Wierch",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1857,7 +1857,7 @@
 	{
 		"id": "pl-topr-dcho",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Chochołowska Dolina I",
+		"camera": "Dolina Chochołowska I",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -2072,7 +2072,7 @@
 	{
 		"id": "sk-vratna-official-page",
 		"resort": "Vrátna",
-		"camera": "Vrátna – oficjalne webcamy (Paseky, Chleb i dolna stacja kolei linowej wymienione na listach stron trzecich)",
+		"camera": "Vrátna – oficjalne kamery (Paseky, Chleb i dolna stacja kolei linowej wymienione na listach stron trzecich)",
 		"country": "SK",
 		"region": "Mała Fatra",
 		"provider": "resort",

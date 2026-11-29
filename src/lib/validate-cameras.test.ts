@@ -1,16 +1,11 @@
+import { readFileSync } from "node:fs";
+import type { ValidateFunction } from "ajv";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
-import type { ValidateFunction } from "ajv";
-
 import type { Camera } from "./cameras.js";
-import {
-	forbiddenEnglishCameraWord,
-	validateCameraList,
-	validateCameraNamesLanguage,
-} from "./validate-cameras.js";
+import { validateCameraList } from "./validate-cameras.js";
 
 const schema = JSON.parse(
 	readFileSync("data/cameras.schema.json", "utf8"),
@@ -35,27 +30,6 @@ const baseCamera: Camera = {
 	live: null,
 	verified: true,
 };
-
-describe("forbiddenEnglishCameraWord", () => {
-	it("detects whole English words case-insensitively", () => {
-		expect(forbiddenEnglishCameraWord("Bania – stok")).toBeNull();
-		expect(forbiddenEnglishCameraWord("Bania — slope")).toBe("slope");
-		expect(forbiddenEnglishCameraWord("górna STATION")).toBe("station");
-		expect(forbiddenEnglishCameraWord("overview")).toBeNull();
-	});
-});
-
-describe("validateCameraNamesLanguage", () => {
-	it("rejects a camera name with a forbidden English word", () => {
-		const bad: Camera = { ...baseCamera, camera: "Test — lower station" };
-		const result = validateCameraNamesLanguage([bad]);
-		expect(result.ok).toBe(false);
-		if (!result.ok) {
-			expect(result.message).toContain("station");
-			expect(result.message).toContain("pl-validate-one");
-		}
-	});
-});
 
 describe("validateCameraList", () => {
 	it("accepts a valid list", () => {
@@ -99,11 +73,37 @@ describe("validateCameraList", () => {
 
 	it("rejects a list with a duplicate id", () => {
 		const validate = createValidator();
-		const twin = { ...baseCamera, id: "pl-dup-test" };
+		const twin = { ...baseCamera, id: "pl-dup-test", camera: "slope" };
 		const result = validateCameraList([twin, twin], validate);
 		expect(result).toEqual({
 			ok: false,
 			message: "Duplicate camera id: pl-dup-test",
 		});
+	});
+
+	it("rejects a camera name with a forbidden English word", () => {
+		const validate = createValidator();
+		const bad: Camera = { ...baseCamera, camera: "Test — lower station" };
+		expect(validateCameraList([bad], validate)).toEqual({
+			ok: false,
+			message:
+				'Camera name has English word "station" (id pl-validate-one): Test — lower station',
+		});
+		for (const word of ["slope", "view", "top", "bottom", "valley", "summit"]) {
+			const result = validateCameraList(
+				[{ ...baseCamera, camera: word.toUpperCase() }],
+				validate,
+			);
+			expect(result.ok).toBe(false);
+		}
+	});
+
+	it("accepts a Polish name when the English word is not whole", () => {
+		const validate = createValidator();
+		const names = ["Bania – stok", "overview", "topór", "stations", "panorama"];
+		for (const camera of names) {
+			const result = validateCameraList([{ ...baseCamera, camera }], validate);
+			expect(result.ok).toBe(true);
+		}
 	});
 });
