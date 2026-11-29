@@ -1,34 +1,5 @@
 [
 	{
-		"id": "pl-e2e-alpha",
-		"resort": "E2E Alpha",
-		"camera": "Slope view",
-		"country": "PL",
-		"region": "Tatry",
-		"provider": "webcamera-pl",
-		"sourceUrl": "https://kamery.test/pl/alpha",
-		"resortUrl": null,
-		"snapshotUrl": "https://kamery.test/pl/alpha.jpg",
-		"live": null,
-		"verified": true
-	},
-	{
-		"id": "pl-e2e-beta",
-		"resort": "E2E Beta",
-		"camera": "Base station",
-		"country": "PL",
-		"region": "Karkonosze",
-		"provider": "topr",
-		"sourceUrl": "https://kamery.test/pl/beta",
-		"resortUrl": "https://kamery.test/pl/beta-resort",
-		"snapshotUrl": "https://kamery.test/pl/beta.jpg",
-		"live": {
-			"kind": "iframe",
-			"url": "https://kamery.test/pl/beta-live"
-		},
-		"verified": true
-	},
-	{
 		"id": "sk-e2e-gamma",
 		"resort": "E2E Gamma",
 		"camera": "Lift top",
@@ -50,8 +21,37 @@
 		"provider": "holidayinfo",
 		"sourceUrl": "https://kamery.test/cz/delta",
 		"resortUrl": null,
-		"snapshotUrl": "https://kamery.test/cz/delta.jpg",
+		"snapshotUrl": null,
 		"live": null,
 		"verified": false
+	},
+	{
+		"id": "pl-e2e-beta",
+		"resort": "E2E Beta",
+		"camera": "Base station",
+		"country": "PL",
+		"region": "Karkonosze",
+		"provider": "topr",
+		"sourceUrl": "https://kamery.test/pl/beta",
+		"resortUrl": "https://kamery.test/pl/beta-resort",
+		"snapshotUrl": "https://kamery.test/pl/beta.jpg",
+		"live": {
+			"kind": "iframe",
+			"url": "https://kamery.test/pl/beta-live"
+		},
+		"verified": true
+	},
+	{
+		"id": "pl-e2e-alpha",
+		"resort": "E2E Alpha",
+		"camera": "Slope view",
+		"country": "PL",
+		"region": "Tatry",
+		"provider": "webcamera-pl",
+		"sourceUrl": "https://kamery.test/pl/alpha",
+		"resortUrl": null,
+		"snapshotUrl": "https://kamery.test/pl/alpha.jpg",
+		"live": null,
+		"verified": true
 	}
 ]
