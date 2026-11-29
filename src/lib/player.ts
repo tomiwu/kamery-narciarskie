@@ -16,17 +16,14 @@ export function youtubeEmbedUrl(url: string): string {
 	return parsed.toString();
 }
 
-/** Picks the player for the full-screen view. Order matches PRD D4. */
+/** Order matches PRD D4: live, then widget, then snapshot, then link. */
 export function choosePlayer(camera: Camera): PlayerChoice {
 	const live = camera.live;
-	if (live?.kind === "iframe") {
-		return { type: "iframe", url: live.url };
-	}
 	if (live?.kind === "youtube") {
 		return { type: "youtube", url: youtubeEmbedUrl(live.url) };
 	}
-	if (live?.kind === "hls") {
-		return { type: "hls", url: live.url };
+	if (live) {
+		return { type: live.kind, url: live.url };
 	}
 	if (camera.widgetUrl) {
 		return { type: "widget", url: camera.widgetUrl };

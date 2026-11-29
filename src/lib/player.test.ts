@@ -38,9 +38,8 @@ describe("choosePlayer", () => {
 		});
 		const choice = choosePlayer(c);
 		expect(choice.type).toBe("youtube");
-		expect(choice).toMatchObject({ type: "youtube" });
 		if (choice.type !== "youtube") {
-			throw new Error("expected youtube");
+			return;
 		}
 		const u = new URL(choice.url);
 		expect(u.searchParams.get("autoplay")).toBe("1");

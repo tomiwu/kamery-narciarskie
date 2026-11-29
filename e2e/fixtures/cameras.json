@@ -53,5 +53,21 @@
 		"snapshotUrl": "https://kamery.test/pl/alpha.jpg",
 		"live": null,
 		"verified": true
+	},
+	{
+		"id": "cz-e2e-echo",
+		"resort": "E2E Echo",
+		"camera": "Stream",
+		"country": "CZ",
+		"region": "Jesioniki",
+		"provider": "resort",
+		"sourceUrl": "https://kamery.test/cz/echo",
+		"resortUrl": null,
+		"snapshotUrl": null,
+		"live": {
+			"kind": "hls",
+			"url": "https://kamery.test/cz/echo.m3u8"
+		},
+		"verified": true
 	}
 ]
