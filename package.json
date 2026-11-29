@@ -17,7 +17,8 @@
 		"serve": "serve dist -l tcp://0.0.0.0:4321"
 	},
 	"dependencies": {
-		"astro": "7.4.13"
+		"astro": "7.4.13",
+		"hls.js": "1.7.4"
 	},
 	"devDependencies": {
 		"@astrojs/check": "0.9.12",

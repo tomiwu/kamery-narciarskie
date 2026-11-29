@@ -1,5 +1,7 @@
 ---
 // biome-ignore lint/correctness/noUnusedImports: The template uses this component.
+import LiveView from "../components/LiveView.astro";
+// biome-ignore lint/correctness/noUnusedImports: The template uses this component.
 import Tile from "../components/Tile.astro";
 import { groupForGrid, loadCameras } from "../lib/cameras";
 
@@ -84,5 +86,10 @@ const cameras = groupForGrid(loadCameras(dataPath));
 				<Tile camera={camera} />
 			))}
 		</div>
+		<LiveView cameras={cameras} />
+		<script>
+			import { initLiveView } from "../scripts/live-view";
+			initLiveView();
+		</script>
 	</body>
 </html>

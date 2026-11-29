@@ -1,0 +1,135 @@
+---
+import type { Camera } from "../lib/cameras";
+
+interface Props {
+	cameras: Camera[];
+}
+
+const { cameras } = Astro.props;
+const camerasJson = JSON.stringify(cameras);
+---
+
+<dialog id="live-dialog" class="live-dialog" aria-labelledby="live-title">
+	<div class="live-dialog__body">
+		<div id="live-player" class="live-dialog__player"></div>
+		<div class="live-dialog__info">
+			<h2 id="live-title" class="live-dialog__title"></h2>
+			<p id="live-meta" class="live-dialog__meta"></p>
+			<p class="live-dialog__source-row">
+				<a
+					id="live-source"
+					href="#"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Otwórz źródło
+				</a>
+			</p>
+		</div>
+		<div class="live-dialog__toolbar">
+			<button type="button" id="live-prev" class="live-dialog__btn">
+				Poprzednia
+			</button>
+			<button type="button" id="live-next" class="live-dialog__btn">
+				Następna
+			</button>
+			<button type="button" id="live-fullscreen" class="live-dialog__btn">
+				Pełny ekran
+			</button>
+			<button type="button" id="live-close" class="live-dialog__btn">
+				Zamknij
+			</button>
+		</div>
+	</div>
+</dialog>
+
+<script type="application/json" id="cameras-data" set:html={camerasJson} />
+
+<style>
+	.live-dialog {
+		box-sizing: border-box;
+		width: 100vw;
+		height: 100vh;
+		max-width: 100vw;
+		max-height: 100vh;
+		margin: 0;
+		padding: 0;
+		border: none;
+		background: #121418;
+		color: #e8eaed;
+	}
+
+	.live-dialog::backdrop {
+		background: #000;
+	}
+
+	.live-dialog__body {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+		padding: 1rem;
+		gap: 1rem;
+		box-sizing: border-box;
+	}
+
+	.live-dialog__player {
+		flex: 1 1 auto;
+		min-height: 0;
+		background: #000;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		overflow: hidden;
+		border-radius: 8px;
+	}
+
+	.live-dialog__player iframe,
+	.live-dialog__player video,
+	.live-dialog__player img {
+		width: 100%;
+		height: 100%;
+		border: 0;
+		object-fit: contain;
+		display: block;
+	}
+
+	.live-dialog__title {
+		margin: 0 0 0.25rem;
+		font-size: 1.25rem;
+		font-weight: 600;
+	}
+
+	.live-dialog__meta {
+		margin: 0 0 0.5rem;
+		color: #9aa0a6;
+		font-size: 0.95rem;
+	}
+
+	.live-dialog__source-row {
+		margin: 0;
+	}
+
+	.live-dialog__source-row a {
+		color: #8ab4f8;
+	}
+
+	.live-dialog__toolbar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+
+	.live-dialog__btn {
+		font: inherit;
+		padding: 0.5rem 1rem;
+		border-radius: 6px;
+		border: 1px solid #3c4043;
+		background: #2a2f36;
+		color: #e8eaed;
+		cursor: pointer;
+	}
+
+	.live-dialog__btn:hover {
+		background: #353b44;
+	}
+</style>
