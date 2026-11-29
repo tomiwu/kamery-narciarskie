@@ -1,0 +1,35 @@
+{
+	"name": "kamery-narciarskie",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=26"
+	},
+	"scripts": {
+		"format": "biome format --write .",
+		"format:check": "biome format .",
+		"lint": "biome lint . --error-on-warnings",
+		"typecheck": "astro check",
+		"test": "vitest run --coverage",
+		"check:data": "tsx scripts/check-data.ts",
+		"build": "astro build",
+		"test:e2e": "playwright test",
+		"serve": "serve dist -l tcp://0.0.0.0:4321"
+	},
+	"dependencies": {
+		"astro": "7.4.13"
+	},
+	"devDependencies": {
+		"@astrojs/check": "0.9.12",
+		"@biomejs/biome": "2.6.9",
+		"@playwright/test": "1.65.1",
+		"@types/node": "26.6.11",
+		"@vitest/coverage-v8": "5.1.2",
+		"ajv": "8.20.0",
+		"ajv-formats": "3.0.1",
+		"serve": "14.2.8",
+		"tsx": "4.23.15",
+		"typescript": "6.0.3",
+		"vitest": "5.1.2"
+	}
+}
