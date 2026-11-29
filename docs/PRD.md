@@ -1,12 +1,14 @@
 # PRD: kamery-narciarskie
 
-Status: approved in the grill on 2026-11-29. Owner: Tomasz Wu (tomiwu). Owner bot: the kamery-narciarskie code bot.
+Status: approved in the grill on 2026-11-29. Map view (section 12) approved in the map grill on 2026-11-29. Owner: Tomasz Wu (tomiwu). Owner bot: the kamery-narciarskie code bot.
 Language: ASD-STE100 Simplified Technical English. The page UI is Polish.
 
 ## 1. Goal
 
 One static web page that shows the webcams of ski resorts in Poland, Slovakia and Czechia in one place.
-Tomasz opens the page on his Mac, his phone or another device in his home network. He sees a grid of current camera images. He clicks a tile to see the live view in full screen.
+Tomasz opens the page on his Mac, his phone or another device in his home network.
+The home page is a map of the mountain areas with a pin for each resort (section 12). He can switch to a grid of current camera images. He clicks a pin or a tile to see the live view.
+The camera grid (sections 4 to 6) comes first. The map view is the next phase, after issues #3, #4, #5, #6, #7 and #9.
 
 ## 2. Users and use
 
@@ -34,7 +36,7 @@ Tomasz can veto each line. A veto changes this table and the issues.
 | D6 | No proxy in v1. `<img>` and `<iframe>` do not need CORS. Research (2026-11-29) found that all tested snapshot hosts accept a foreign `Referer`. Images use `referrerpolicy="no-referrer"`. YouTube iframes keep `strict-origin-when-cross-origin`, because YouTube rejects embeds without a referrer. The seed data has no HLS URL. If a later HLS source blocks CORS, a new issue adds a small local proxy (`npm run serve:proxy`). | Task brief: "decide and record". |
 | D7 | Hosting: the private repo is not published. Tomasz runs the site locally with `npm run build` and `npm run serve` (`0.0.0.0:4321`), and opens a public DEMO on GitHub Pages (D17). | Private repo. GitHub Pages on a private repo needs GitHub Pro. |
 | D8 | Features v1: filter by country and by region, search box, favourites (localStorage only), full-screen view of one camera, responsive layout (phone and desktop). Filters live in the URL query, so a link keeps them. | Grill Q5. |
-| D9 | Not in v1: map, snow depth, weather, open lifts, user accounts, backend. | Grill Q5. |
+| D9 | Not in v1: weather beyond Open-Meteo snow (D22), open lifts, user accounts, backend. The map view, snow depth and slopes are the next phase (section 12, D18–D26). | Grill Q5, then map grill 2026-11-29. |
 | D10 | Dead cameras: a weekly scheduled workflow checks every `snapshotUrl` and `sourceUrl`. It opens one GitHub issue (label `dead-camera`, NO `Sandcastle` label) for each dead camera. It does not open a second issue for the same camera. The page hides a tile when its image does not load. | Grill Q6. |
 | D11 | UI language: Polish only. Code, docs, issues and commits: English (ASD-STE100). | Grill Q7. |
 | D12 | Data: one file `data/cameras.json` with the schema `data/cameras.schema.json`. The seed has 177 cameras at 70 resorts (PL 99, SK 48, CZ 30) from the research of 2026-11-29 (`docs/research/providers.md`). Region = mountain range with a Polish name. The same range in two countries has the same name (for example Karkonosze, Tatry). | Research. |
@@ -43,6 +45,16 @@ Tomasz can veto each line. A veto changes this table and the issues.
 | D15 | Loop: Sandcastle 0.12.0, Podman with `--userns=keep-id`. Since 2026-11-29 14:40 (Tomasz: "start working using Cursor CLI", demo fast): `AGENT_PRIMARY=cursor`. The local Cursor CLI is the only agent: author `composer-2.5`, reviewer `grok-4.7-high` (a different model; `gpt-5.3-codex` is not in the Cursor plan). Claude Code (author `claude-sonnet-5-5`, reviewer `opus`) is the setup when `AGENT_PRIMARY` is not set. Fixer: up to 3 tries. No Cursor cloud agents. | Claude weekly limit until 2026-11-30 05:00 UTC. |
 | D16 | Browsers: the last two versions of Safari (macOS, iOS) and Chrome. No support for old browsers. | Personal use. |
 | D17 | Demo: a separate PUBLIC repo `tomiwu/kamery-narciarskie-demo` holds only the built static site (branch `main`, root, GitHub Pages). URL: https://tomiwu.github.io/kamery-narciarskie-demo/. `scripts/deploy-demo.sh` builds `origin/main` (merged code only) with `SITE_URL=https://tomiwu.github.io` and `SITE_BASE=/kamery-narciarskie-demo/` and force-pushes `dist/`. `astro.config.mjs` reads `site` and `base` from these env vars (defaults: no site, base `/`). All internal links and assets use `import.meta.env.BASE_URL`. The demo has `robots.txt` with `Disallow: /`. | Tomasz 2026-11-29 14:40: "Publish that on my GitHub pages". |
+| D18 | The map is the home page. The grid stays behind a "Mapa / Siatka" switch. The URL query `widok=siatka` opens the grid. The default is the map. | Map grill Q1, Tomasz agreed 2026-11-29. |
+| D19 | Map library: MapLibre GL JS, newest stable (6.20.0 on 2026-11-27), pinned, no `^`. Tiles: OpenFreeMap style `https://tiles.openfreemap.org/styles/liberty` (OpenStreetMap data, no API key, no cost). OpenFreeMap has no DEM. Hillshade and terrain come from Mapterhorn `https://tiles.mapterhorn.com/tilejson.json` (free, open CORS). The map loads only with a dynamic import when the map view is shown. | Map grill Q2. |
+| D20 | Area: all regions that have cameras in `data/cameras.json` (Carpathians, Tatras, Sudetes and Krkonoše / Karkonosze in PL, CZ and SK). The first view fits all pins. Pins show resort names and cluster when the map is zoomed out. | Map grill Q3. |
+| D21 | A click on a resort pin opens a panel from the right (a bottom sheet on the phone). The panel shows the resort snapshots, the live player from D4, the snow data and the slope information. Each resort has a shareable URL `#osrodek=<resortId>`. | Map grill Q4. |
+| D22 | Snow: Open-Meteo snow depth and new snow, fetched at build time (no API key). A scheduled GitHub Actions workflow rebuilds the site and redeploys the demo every 3 hours. The job skips the deploy with a clear message when the deploy secret is missing (Tomasz adds the secret in GitHub settings). Pins use colour for snow depth. There is no snow guess from camera snapshots. Resort snow reports are a later, low-priority issue. | Map grill Q5; Tomasz: real snow data replaces a snapshot guess. |
+| D23 | Slopes: at resort zoom, draw runs and lifts where OpenSkiData (the data behind OpenSkiMap) has them. Do not use `tiles.openskimap.org` (the project does not permit direct use of those tiles). Use the OpenSkiData download, clipped to the project area, and ship a small file with the site. | Map grill Q7; Tomasz: slopes where they are available. |
+| D24 | Season: winter mode from 1 December to 15 April inclusive (timezone Europe/Warsaw), summer mode for the rest of the year. A "Zima / Lato" toggle lets Tomasz switch by hand. | Map grill Q10. |
+| D25 | Summer mode keeps the same map and camera pins, hides snow and slopes, and shows MTB and road-bike routes from OpenStreetMap (Waymarked Trails tiles). Summer work has priority low and comes after the winter map. | Map grill Q11; Tomasz: seasonal use, bike later. |
+| D26 | The loop finishes the open grid issues #3, #4, #5, #6, #7 and #9 first. Every map issue is blocked so that it starts only after those issues. | Map grill Q9. |
+
 
 ## 4. Scope v1 (user view, Polish UI)
 
@@ -53,6 +65,7 @@ Tomasz can veto each line. A veto changes this table and the issues.
 - Full-screen view: live player or large image, resort and camera name, "Źródło" link, buttons "Poprzednia", "Następna", "Pełny ekran", "Zamknij". Escape closes the view. The URL hash `#kamera=<id>` opens one camera directly.
 - A tile with a failed image is hidden. The footer shows "Ukryte kamery: N" when N > 0.
 - Empty state: "Brak kamer dla tych filtrów."
+- The map view (home page, after D18) is in section 12.
 
 ## 5. Data model
 
@@ -75,6 +88,7 @@ Tomasz can veto each line. A veto changes this table and the issues.
 
 Seed facts: 162 cameras have a snapshot, 87 have a live player (85 iframe, 2 YouTube), 2 have only a source link (Špindlerův Mlýn overview, Vrátna).
 Camera names in the seed are English. Issue "Polish camera names" changes them.
+The map view adds `data/resorts.json` with a latitude and a longitude for each resort (section 12).
 
 ## 6. Architecture
 
@@ -118,8 +132,61 @@ Camera names in the seed are English. Issue "Polish camera names" changes them.
 - R2 A provider blocks foreign `Referer` or hotlinks later. Mitigation: D6 proxy issue when it happens.
 - R3 Live iframes of camera pages (for example `*.webcamera.pl`) show ads and can stop working in an iframe (`X-Frame-Options`). Mitigation: fallback order D4.
 - R4 The seed is a subset. WebCamera.pl lists about 250 to 300 ski cameras. Open item: a later data issue can add more cameras.
-- O1 GitHub Pro (about 4 USD per month) would allow branch protection. Tomasz's decision. Default: no.
+- O1 GitHub Pro (about 4 USD per month) would allow branch protection. Tomasz's decision. Default: no. The source repo is public as of 2026-11-29, so Actions minutes and branch protection are available on the Free plan if Tomasz wants protection later.
+- R5 Open-Meteo or a tile host is down. Mitigation: the last `data/snow.json` (or no colours); pins and snapshots still work; the map shows a short Polish message if the style fails to load.
+- R6 The scheduled demo deploy has no secret. Mitigation: the job skips the deploy and exits 0 for that step (D22).
+- O2 Tomasz must add a write deploy key or a PAT for `tomiwu/kamery-narciarskie-demo` as a repository secret (see section 12). The workflow does not invent a secret.
 
 ## 11. Delivery
 
 The issues with the label `Sandcastle` are the plan. The first issue is the tooling skeleton and CI. The Sandcastle loop on the box does the issues in priority order and opens one PR for each issue. Tomasz merges.
+Map-view issues (section 12) start only after issues #3, #4, #5, #6, #7 and #9 (D26). Tomasz asked to merge every green PR and to redeploy the demo without a new question (2026-11-29).
+
+## 12. Map view (next phase)
+
+Status: approved in the map grill on 2026-11-29 (Q1–Q11 and the earlier answers that Tomasz accepted). This phase starts after the open grid issues (D26).
+
+### 12.1 What Tomasz sees
+
+- The first view is the map (D18). A "Mapa / Siatka" control switches the view. The grid from section 4 stays, with the same filters, search and favourites.
+- The map covers every region in the camera data, not only the Carpathians (D20). The first view fits all pins.
+- Each resort has one pin with its name. Pins cluster when the map is zoomed out. Country, region, search and "Tylko ulubione" filters hide pins that have no remaining visible camera.
+- A click on a pin opens a panel from the right on the desktop, and a bottom sheet on the phone (D21). The panel shows: resort name, region and country, snow figures (when present), the camera snapshots, and the live player (the same player as D4). A camera click in the panel opens the full-screen view from section 4.
+- Each resort has a shareable URL: `#osrodek=<resortId>`. The hash `#kamera=<id>` from the grid still opens the full-screen camera view. The query `widok=siatka` opens the grid.
+- In winter mode, pin colour shows snow depth. A short legend explains the colours. A resort without snow data uses a neutral colour.
+- When the map is at resort zoom (about zoom 12 and above), runs and lifts from OpenSkiData appear where they exist (D23).
+- Season (D24, D25): from 1 December to 15 April (Europe/Warsaw) the site starts in winter mode. The rest of the year it starts in summer mode. The "Zima / Lato" toggle overrides the date for that visit (URL query `sezon=zima` or `sezon=lato`). Summer mode keeps the pins and the cameras, hides snow colours, snow figures and slopes, and shows MTB and road-bike routes.
+
+Polish UI labels (correct diacritics): "Mapa", "Siatka", "Zima", "Lato", "Pokrywa śnieżna", "Nowy śnieg", "Brak danych o śniegu", "Legenda śniegu". Attribution in the footer or on the map: OpenStreetMap, OpenFreeMap, Mapterhorn, Open-Meteo, OpenSkiData / OpenSkiMap, and Waymarked Trails when those layers are on.
+
+### 12.2 Data
+
+- `data/resorts.json` (schema `data/resorts.schema.json`): one object per resort. Fields: `id` (stable, pattern like camera ids), `name` (must match `cameras[].resort`), `country`, `region`, `lat`, `lon`. 70 resorts in the seed, all names unique. The data check joins resorts to cameras: every camera has exactly one resort; every resort has at least one camera; coordinates sit in a loose box around the project area (lat 47 to 52, lon 12 to 25).
+- A helper script may geocode with OSM Nominatim (one request per second, a clear `User-Agent` with the repo URL). The script does not run in CI. The filled coordinates are committed. Wrong points are fixed by hand.
+- Snow file `data/snow.json` is generated at fetch time and is git-ignored. It is not committed on a schedule (that would add noise to `main`). The build reads `SNOW_DATA` or `data/snow.json` when the file exists. When the file is missing, pins have no snow colour and the panel shows "Brak danych o śniegu". Tests use `e2e/fixtures/snow.json` and `SNOW_DATA`.
+- Open-Meteo (no key): `https://api.open-meteo.com/v1/forecast` with `hourly=snow_depth` (metres; convert to cm) and `daily=snowfall_sum` (cm), `timezone=Europe/Warsaw`, `forecast_days=1`. Several resorts go in one request (comma-separated coordinates; batches of at most 20). Only the scheduled workflow and a manual `npm run fetch:snow` call the real API. CI does not.
+- Slopes: a clipped OpenSkiData extract (`data/slopes.json` or two files for runs and lifts) is committed. Do not download the world file into CI or into the repo. Do not call `tiles.openskimap.org`. Target size: small enough for the static site (aim under 2 MB). Load the layer only at resort zoom.
+
+### 12.3 Architecture
+
+- The site stays static, one Astro output, no backend. MapLibre loads only on the map view (dynamic import), like hls.js.
+- Style URL and DEM URL come from the build config (`MAP_STYLE_URL`, `MAP_TERRAIN_URL`), so tests can point them at `https://kamery.test/`.
+- Pure logic in `src/lib/`: resort grouping, bounds, snow colour, season from a date, URL state for `widok` and `sezon`. Unit tests cover this logic.
+- The browser still loads camera images and players only from the providers (D5). Snow figures are numbers in the built site. Slope and bike layers are map data, not camera media.
+
+### 12.4 Tests
+
+The rules in section 7 still apply. Additions:
+
+- No network in unit tests or in Playwright. E2E still fails on any host other than `localhost` and `kamery.test`.
+- Map style, glyphs, sprites, tiles, Mapterhorn DEM, Open-Meteo, OpenSkiData and Waymarked Trails must not be called in CI. The test build uses a fake style and fake tiles on `https://kamery.test/`. Playwright `page.route` serves them from `e2e/fixtures/`.
+- Snow tests use a fixture file. The fetch function takes an injected `fetch` (same pattern as the link check).
+- Keep the coverage gate at 90 % for `src/lib/**`. All 7 CI jobs stay required and green. The scheduled snow-and-deploy workflow is not a required check.
+
+### 12.5 Scheduled rebuild and demo deploy
+
+- Workflow (new file, not a CI required job): `schedule: cron '0 */3 * * *'` (every 3 hours, UTC) and `workflow_dispatch`.
+- Steps: check out `main`, fetch Open-Meteo snow, build with `SITE_URL=https://tomiwu.github.io` and `SITE_BASE=/kamery-narciarskie-demo/`, then push `dist/` to `tomiwu/kamery-narciarskie-demo` the same way as `scripts/deploy-demo.sh`.
+- `GITHUB_TOKEN` cannot push to a second repository. Tomasz must add a repository secret on `tomiwu/kamery-narciarskie` through GitHub settings (Settings → Secrets and variables → Actions). Preferred secret: `DEMO_DEPLOY_KEY`, an SSH write deploy key on `tomiwu/kamery-narciarskie-demo` only. A fine-grained PAT with Contents write on the demo repo (`DEMO_DEPLOY_TOKEN`) is the other option. The secret is never written in the repo, in an issue or in a log value.
+- If the secret is missing, the job logs one clear line, skips the deploy, and does not fail the workflow for that reason. The snow fetch and the build can still run (or the deploy step is skipped after a successful build).
+- Local and box deploys keep using `scripts/deploy-demo.sh` (box `gh` login, `env -u GH_TOKEN`).

@@ -16,7 +16,7 @@
 	{
 		"id": "cz-pustevny-hi-2121",
 		"resort": "Pustevny",
-		"camera": "Pustevny cableway (Holidayinfo camera 2121)",
+		"camera": "Pustevny – kolej linowa (kamera Holidayinfo 2121)",
 		"country": "CZ",
 		"region": "Beskidy Morawskie",
 		"provider": "holidayinfo",
@@ -30,7 +30,7 @@
 	{
 		"id": "cz-pustevny-hi-3160",
 		"resort": "Pustevny",
-		"camera": "Pustevny (Holidayinfo camera 3160)",
+		"camera": "Pustevny (kamera Holidayinfo 3160)",
 		"country": "CZ",
 		"region": "Beskidy Morawskie",
 		"provider": "holidayinfo",
@@ -113,7 +113,7 @@
 	{
 		"id": "cz-holidayinfo-2105",
 		"resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
-		"camera": "Pec pod Sněžkou — Zahrádky / Sněžka area (camera 2105)",
+		"camera": "Pec pod Sněžkou – Zahrádky / okolica Sněžki (kamera 2105)",
 		"country": "CZ",
 		"region": "Karkonosze",
 		"provider": "holidayinfo",
@@ -281,7 +281,7 @@
 	{
 		"id": "cz-holidayinfo-3152",
 		"resort": "SkiResort ČERNÁ HORA – PEC (Černá hora)",
-		"camera": "Hofmanky (second camera)",
+		"camera": "Hofmanky (druga kamera)",
 		"country": "CZ",
 		"region": "Karkonosze",
 		"provider": "holidayinfo",
@@ -309,7 +309,7 @@
 	{
 		"id": "cz-spindl-official-overview",
 		"resort": "Špindlerův Mlýn",
-		"camera": "Official overview of Špindlerův Mlýn webcams (Medvědín, Svatý Petr, Hromovka, Horní Mísečky, Na Pláni, and others)",
+		"camera": "Oficjalny przegląd kamer Špindlerův Mlýn (Medvědín, Svatý Petr, Hromovka, Horní Mísečky, Na Pláni i inne)",
 		"country": "CZ",
 		"region": "Karkonosze",
 		"provider": "holidayinfo",
@@ -322,7 +322,7 @@
 	{
 		"id": "cz-dolnimorava-detskypark",
 		"resort": "Dolní Morava",
-		"camera": "Mamutík ski park",
+		"camera": "Mamutík – park narciarski",
 		"country": "CZ",
 		"region": "Masyw Śnieżnika",
 		"provider": "holidayinfo",
@@ -335,7 +335,7 @@
 	{
 		"id": "cz-dolnimorava-sjezdb",
 		"resort": "Dolní Morava",
-		"camera": "Slope B — finish",
+		"camera": "Stok B – meta",
 		"country": "CZ",
 		"region": "Masyw Śnieżnika",
 		"provider": "holidayinfo",
@@ -349,7 +349,7 @@
 	{
 		"id": "cz-dolnimorava-sjezdbsit",
 		"resort": "Dolní Morava",
-		"camera": "Slope B — middle",
+		"camera": "Stok B – środek",
 		"country": "CZ",
 		"region": "Masyw Śnieżnika",
 		"provider": "holidayinfo",
@@ -362,7 +362,7 @@
 	{
 		"id": "cz-dolnimorava-skalka1",
 		"resort": "Dolní Morava",
-		"camera": "Stezka v oblacích / Chata Slaměnka area",
+		"camera": "Stezka v oblacích / okolica Chaty Slaměnka",
 		"country": "CZ",
 		"region": "Masyw Śnieżnika",
 		"provider": "holidayinfo",
@@ -375,7 +375,7 @@
 	{
 		"id": "cz-dolnimorava-slamnik",
 		"resort": "Dolní Morava",
-		"camera": "Slamník slope",
+		"camera": "Slamník – stok",
 		"country": "CZ",
 		"region": "Masyw Śnieżnika",
 		"provider": "holidayinfo",
@@ -389,7 +389,7 @@
 	{
 		"id": "cz-dolnimorava-vez",
 		"resort": "Dolní Morava",
-		"camera": "Sky Bridge 721 / tower",
+		"camera": "Sky Bridge 721 / wieża",
 		"country": "CZ",
 		"region": "Masyw Śnieżnika",
 		"provider": "holidayinfo",
@@ -403,7 +403,7 @@
 	{
 		"id": "cz-holidayinfo-2169",
 		"resort": "Dolní Morava",
-		"camera": "Velký and Malý Slon slopes",
+		"camera": "Velký i Malý Slon – stoki",
 		"country": "CZ",
 		"region": "Masyw Śnieżnika",
 		"provider": "holidayinfo",
@@ -417,7 +417,7 @@
 	{
 		"id": "pl-webcamera-jaworzyna",
 		"resort": "Jaworzyna Krynicka (PKL)",
-		"camera": "Jaworzyna Krynicka — panorama",
+		"camera": "Jaworzyna Krynicka – panorama",
 		"country": "PL",
 		"region": "Beskid Sądecki",
 		"provider": "webcamera-pl",
@@ -434,7 +434,7 @@
 	{
 		"id": "pl-webcamera-jaworzyna-stok-harnas-express",
 		"resort": "Jaworzyna Krynicka (PKL)",
-		"camera": "Jaworzyna — Harnaś Express",
+		"camera": "Jaworzyna – Harnaś Express",
 		"country": "PL",
 		"region": "Beskid Sądecki",
 		"provider": "webcamera-pl",
@@ -451,7 +451,7 @@
 	{
 		"id": "pl-webcamera-jaworzyna-stok-trasa-niebieska",
 		"resort": "Jaworzyna Krynicka (PKL)",
-		"camera": "Jaworzyna — blue run 7",
+		"camera": "Jaworzyna – niebieska trasa 7",
 		"country": "PL",
 		"region": "Beskid Sądecki",
 		"provider": "webcamera-pl",
@@ -502,7 +502,7 @@
 	{
 		"id": "pl-webcamera-slotwinyarena-2",
 		"resort": "Słotwiny Arena, Krynica-Zdrój",
-		"camera": "Słotwiny Arena — lower station",
+		"camera": "Słotwiny Arena – dolna stacja",
 		"country": "PL",
 		"region": "Beskid Sądecki",
 		"provider": "webcamera-pl",
@@ -536,7 +536,7 @@
 	{
 		"id": "pl-webcamera-beskidsport",
 		"resort": "Beskid Sport Arena, Szczyrk",
-		"camera": "Beskid Sport Arena — upper section",
+		"camera": "Beskid Sport Arena – górna część",
 		"country": "PL",
 		"region": "Beskid Śląski",
 		"provider": "webcamera-pl",
@@ -837,7 +837,7 @@
 	{
 		"id": "pl-webcamera-zawoja",
 		"resort": "Mosorny Groń, Zawoja (PKL)",
-		"camera": "Mosorny Groń — upper station",
+		"camera": "Mosorny Groń – górna stacja",
 		"country": "PL",
 		"region": "Beskid Żywiecki",
 		"provider": "webcamera-pl",
@@ -854,7 +854,7 @@
 	{
 		"id": "pl-webcamera-bieszczadski",
 		"resort": "Bieszczad Ski, Wańkowa",
-		"camera": "Bieszczad Ski — slope",
+		"camera": "Bieszczad Ski – stok",
 		"country": "PL",
 		"region": "Bieszczady",
 		"provider": "webcamera-pl",
@@ -871,7 +871,7 @@
 	{
 		"id": "pl-webcamera-bieszczadski-gornastacja",
 		"resort": "Bieszczad Ski, Wańkowa",
-		"camera": "Bieszczad Ski — upper station",
+		"camera": "Bieszczad Ski – górna stacja",
 		"country": "PL",
 		"region": "Bieszczady",
 		"provider": "webcamera-pl",
@@ -939,7 +939,7 @@
 	{
 		"id": "pl-webcamera-zieleniec-2",
 		"resort": "Zieleniec Sport Arena",
-		"camera": "Zieleniec — lower section",
+		"camera": "Zieleniec – dolna część",
 		"country": "PL",
 		"region": "Góry Orlickie",
 		"provider": "webcamera-pl",
@@ -956,7 +956,7 @@
 	{
 		"id": "pl-zieleniec-yt-NlYLpTWWJy0",
 		"resort": "Zieleniec Sport Arena",
-		"camera": "Mieszko / additional YouTube embed on the official page",
+		"camera": "Mieszko / dodatkowe osadzenie YouTube na stronie oficjalnej",
 		"country": "PL",
 		"region": "Góry Orlickie",
 		"provider": "youtube",
@@ -972,7 +972,7 @@
 	{
 		"id": "pl-zieleniec-yt-tDpvTonSkHI",
 		"resort": "Zieleniec Sport Arena",
-		"camera": "Mieszko — YouTube live or video (official page embed)",
+		"camera": "Mieszko – YouTube na żywo lub wideo (osadzenie na stronie oficjalnej)",
 		"country": "PL",
 		"region": "Góry Orlickie",
 		"provider": "youtube",
@@ -1039,7 +1039,7 @@
 	{
 		"id": "pl-webcamera-grapa-zieleniec",
 		"resort": "Zieleniec Sport Arena (Grapa)",
-		"camera": "Grapa — upper station",
+		"camera": "Grapa – górna stacja",
 		"country": "PL",
 		"region": "Góry Orlickie",
 		"provider": "webcamera-pl",
@@ -1073,7 +1073,7 @@
 	{
 		"id": "pl-webcamera-karpacz-bialyjar",
 		"resort": "Karpacz Biały Jar (Winterpol)",
-		"camera": "Biały Jar — slope",
+		"camera": "Biały Jar – stok",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "webcamera-pl",
@@ -1090,7 +1090,7 @@
 	{
 		"id": "pl-webcamera-karpacz-bialyjar-2",
 		"resort": "Karpacz Biały Jar (Winterpol)",
-		"camera": "Biały Jar — magic carpet",
+		"camera": "Biały Jar – wyciąg taśmowy",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "webcamera-pl",
@@ -1107,7 +1107,7 @@
 	{
 		"id": "pl-karpacz-infoo-09a04d0e",
 		"resort": "Karpacz Ski Arena",
-		"camera": "View from the upper lift station (second camera)",
+		"camera": "Widok z górnej stacji wyciągu (druga kamera)",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "infoo",
@@ -1123,7 +1123,7 @@
 	{
 		"id": "pl-karpacz-infoo-1c78a3fc",
 		"resort": "Karpacz Ski Arena",
-		"camera": "Lift Jan",
+		"camera": "Wyciąg Jan",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "infoo",
@@ -1139,7 +1139,7 @@
 	{
 		"id": "pl-karpacz-infoo-3e792a9d",
 		"resort": "Karpacz Ski Arena",
-		"camera": "Lift Euro",
+		"camera": "Wyciąg Euro",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "infoo",
@@ -1155,7 +1155,7 @@
 	{
 		"id": "pl-karpacz-infoo-72e1da85",
 		"resort": "Karpacz Ski Arena",
-		"camera": "View from the upper lift station",
+		"camera": "Widok z górnej stacji wyciągu",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "infoo",
@@ -1171,7 +1171,7 @@
 	{
 		"id": "pl-karpacz-infoo-ac3adeac",
 		"resort": "Karpacz Ski Arena",
-		"camera": "Magic carpet",
+		"camera": "Wyciąg taśmowy",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "infoo",
@@ -1187,7 +1187,7 @@
 	{
 		"id": "pl-karpacz-infoo-c329e78a",
 		"resort": "Karpacz Ski Arena",
-		"camera": "View from the bottom station",
+		"camera": "Widok z dolnej stacji",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "infoo",
@@ -1203,7 +1203,7 @@
 	{
 		"id": "pl-webcamera-karpacz-ski-arena",
 		"resort": "Karpacz Ski Arena",
-		"camera": "Karpacz Ski Arena — lower station (WebCamera page)",
+		"camera": "Karpacz Ski Arena – dolna stacja (strona WebCamera)",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "webcamera-pl",
@@ -1237,7 +1237,7 @@
 	{
 		"id": "pl-webcamera-sudetylift",
 		"resort": "Ski Arena Szrenica, Szklarska Poręba",
-		"camera": "Szrenica — Ski Arena",
+		"camera": "Szrenica – Ski Arena",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "webcamera-pl",
@@ -1254,7 +1254,7 @@
 	{
 		"id": "pl-webcamera-sudetylift-gora",
 		"resort": "Ski Arena Szrenica, Szklarska Poręba",
-		"camera": "Szrenica — upper area",
+		"camera": "Szrenica – górna okolica",
 		"country": "PL",
 		"region": "Karkonosze",
 		"provider": "webcamera-pl",
@@ -1271,7 +1271,7 @@
 	{
 		"id": "pl-czarnagora-player-53a2ce",
 		"resort": "Czarna Góra Resort, Sienna",
-		"camera": "Lower section of run B",
+		"camera": "Dolna część trasy B",
 		"country": "PL",
 		"region": "Masyw Śnieżnika",
 		"provider": "webcamera-pl",
@@ -1287,7 +1287,7 @@
 	{
 		"id": "pl-czarnagora-player-8569b4",
 		"resort": "Czarna Góra Resort, Sienna",
-		"camera": "Panorama from Luxtorpeda",
+		"camera": "Panorama z Luxtorpedy",
 		"country": "PL",
 		"region": "Masyw Śnieżnika",
 		"provider": "webcamera-pl",
@@ -1303,7 +1303,7 @@
 	{
 		"id": "pl-czarnagora-player-f9c7c1",
 		"resort": "Czarna Góra Resort, Sienna",
-		"camera": "Luxtorpeda upper station",
+		"camera": "Luxtorpeda – górna stacja",
 		"country": "PL",
 		"region": "Masyw Śnieżnika",
 		"provider": "webcamera-pl",
@@ -1319,7 +1319,7 @@
 	{
 		"id": "pl-webcamera-czarna-gora-kamera-panorama",
 		"resort": "Czarna Góra Resort, Sienna",
-		"camera": "Czarna Góra — Luxtorpeda panorama (WebCamera page)",
+		"camera": "Czarna Góra – panorama Luxtorpedy (strona WebCamera)",
 		"country": "PL",
 		"region": "Masyw Śnieżnika",
 		"provider": "webcamera-pl",
@@ -1387,7 +1387,7 @@
 	{
 		"id": "pl-webcamera-szczawnica-palenica",
 		"resort": "Palenica, Szczawnica (PKL)",
-		"camera": "Palenica — slope",
+		"camera": "Palenica – stok",
 		"country": "PL",
 		"region": "Pieniny",
 		"provider": "webcamera-pl",
@@ -1421,7 +1421,7 @@
 	{
 		"id": "pl-webcamera-bania-stok",
 		"resort": "Bania Ski & Fun, Białka Tatrzańska",
-		"camera": "Bania — slope",
+		"camera": "Bania – stok",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1438,7 +1438,7 @@
 	{
 		"id": "pl-webcamera-bialka-bania1",
 		"resort": "Bania Ski & Fun, Białka Tatrzańska",
-		"camera": "Bania — resort and hotel view",
+		"camera": "Bania – widok na ośrodek i hotel",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1540,7 +1540,7 @@
 	{
 		"id": "pl-webcamera-jurgow-ski-gorna-stacja",
 		"resort": "Jurgów Ski",
-		"camera": "Jurgów Ski — upper station",
+		"camera": "Jurgów Ski – górna stacja",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1557,7 +1557,7 @@
 	{
 		"id": "pl-webcamera-bialka-kaniowka",
 		"resort": "Kaniówka, Białka Tatrzańska",
-		"camera": "Kaniówka — slope",
+		"camera": "Kaniówka – stok",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1574,7 +1574,7 @@
 	{
 		"id": "pl-webcamera-kaniowka-stok",
 		"resort": "Kaniówka, Białka Tatrzańska",
-		"camera": "Kaniówka — upper station",
+		"camera": "Kaniówka – górna stacja",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1608,7 +1608,7 @@
 	{
 		"id": "pl-webcamera-kasprowy-gasienicowa",
 		"resort": "Kasprowy Wierch (PKL Zakopane)",
-		"camera": "Kasprowy Wierch — Gąsienicowa Valley",
+		"camera": "Kasprowy Wierch – Dolina Gąsienicowa",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1625,7 +1625,7 @@
 	{
 		"id": "pl-webcamera-kasprowy-wierch",
 		"resort": "Kasprowy Wierch (PKL Zakopane)",
-		"camera": "Kasprowy Wierch — cable car",
+		"camera": "Kasprowy Wierch – kolej linowa",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1642,7 +1642,7 @@
 	{
 		"id": "pl-webcamera-kasprowy4",
 		"resort": "Kasprowy Wierch (PKL Zakopane)",
-		"camera": "Kasprowy Wierch — live view 4",
+		"camera": "Kasprowy Wierch – widok na żywo 4",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1659,7 +1659,7 @@
 	{
 		"id": "pl-bialka-official-iv",
 		"resort": "Kotelnica Białczańska",
-		"camera": "Upper station of chairlift IV",
+		"camera": "Górna stacja kolei krzesełkowej IV",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "resort",
@@ -1672,7 +1672,7 @@
 	{
 		"id": "pl-bialka-official-ix",
 		"resort": "Kotelnica Białczańska",
-		"camera": "Upper station of chairlift IX",
+		"camera": "Górna stacja kolei krzesełkowej IX",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "resort",
@@ -1685,7 +1685,7 @@
 	{
 		"id": "pl-bialka-official-viii",
 		"resort": "Kotelnica Białczańska",
-		"camera": "Upper station of chairlift VIII",
+		"camera": "Górna stacja kolei krzesełkowej VIII",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "resort",
@@ -1698,7 +1698,7 @@
 	{
 		"id": "pl-bialka-player-kotelnica_cam_0b240f",
 		"resort": "Kotelnica Białczańska",
-		"camera": "Kotelnica — Remiaszów or additional live view",
+		"camera": "Kotelnica – Remiaszów lub dodatkowy widok na żywo",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1714,7 +1714,7 @@
 	{
 		"id": "pl-bialka-player-kotelnica_cam_d105f8",
 		"resort": "Kotelnica Białczańska",
-		"camera": "Kotelnica — Jankulakowski Wierch or additional live view",
+		"camera": "Kotelnica – Jankulakowski Wierch lub dodatkowy widok na żywo",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1730,7 +1730,7 @@
 	{
 		"id": "pl-bialka-player-kotelnica_cam_ea8e3d",
 		"resort": "Kotelnica Białczańska",
-		"camera": "Kotelnica — Pasieka Express or additional live view",
+		"camera": "Kotelnica – Pasieka Express lub dodatkowy widok na żywo",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1797,7 +1797,7 @@
 	{
 		"id": "pl-webcamera-rusinski",
 		"resort": "Rusiń-Ski, Bukowina Tatrzańska",
-		"camera": "Rusiń-Ski — upper station",
+		"camera": "Rusiń-Ski – górna stacja",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "webcamera-pl",
@@ -1831,7 +1831,7 @@
 	{
 		"id": "pl-topr-czgr",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Czarna Góra — High Tatras panorama",
+		"camera": "Czarna Góra – panorama Wysokich Tatr",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1844,7 +1844,7 @@
 	{
 		"id": "pl-topr-dch2",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Chochołowska Valley II — view of Kominiarski Wierch",
+		"camera": "Dolina Chochołowska II – widok na Kominiarski Wierch",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1857,7 +1857,7 @@
 	{
 		"id": "pl-topr-dcho",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Chochołowska Valley I",
+		"camera": "Dolina Chochołowska I",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1870,7 +1870,7 @@
 	{
 		"id": "pl-topr-hala",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Hala Gąsienicowa I — view of Granaty",
+		"camera": "Hala Gąsienicowa I – widok na Granaty",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1883,7 +1883,7 @@
 	{
 		"id": "pl-topr-hgkw",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Hala Gąsienicowa II — view of Kasprowy Wierch",
+		"camera": "Hala Gąsienicowa II – widok na Kasprowy Wierch",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1896,7 +1896,7 @@
 	{
 		"id": "pl-topr-kscw",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Kościelisko — view of Czerwone Wierchy",
+		"camera": "Kościelisko – widok na Czerwone Wierchy",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1909,7 +1909,7 @@
 	{
 		"id": "pl-topr-kwgr",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Kasprowy Wierch II — view of Czerwone Wierchy",
+		"camera": "Kasprowy Wierch II – widok na Czerwone Wierchy",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1935,7 +1935,7 @@
 	{
 		"id": "pl-topr-momn",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Morskie Oko II — view of Mnich",
+		"camera": "Morskie Oko II – widok na Mnicha",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1948,7 +1948,7 @@
 	{
 		"id": "pl-topr-mors",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Morskie Oko I — view of Rysy",
+		"camera": "Morskie Oko I – widok na Rysy",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1961,7 +1961,7 @@
 	{
 		"id": "pl-topr-psdb",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Five Polish Lakes II — view of Granaty",
+		"camera": "Pięć Stawów Polskich II – widok na Granaty",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -1974,7 +1974,7 @@
 	{
 		"id": "pl-topr-psps",
 		"resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
-		"camera": "Five Polish Lakes I — view of Przedni Staw",
+		"camera": "Pięć Stawów Polskich I – widok na Przedni Staw",
 		"country": "PL",
 		"region": "Tatry",
 		"provider": "topr",
@@ -2038,7 +2038,7 @@
 	{
 		"id": "sk-webcamera-bachledova-dolina",
 		"resort": "Bachledka Ski & Sun",
-		"camera": "Bachledka — Bachledova dolina",
+		"camera": "Bachledka – Bachledova dolina",
 		"country": "SK",
 		"region": "Magura Spiska",
 		"provider": "webcamera-pl",
@@ -2055,7 +2055,7 @@
 	{
 		"id": "sk-webcamera-bachledova-jeziersko",
 		"resort": "Bachledka Ski & Sun",
-		"camera": "Bachledka — Jezersko",
+		"camera": "Bachledka – Jezersko",
 		"country": "SK",
 		"region": "Magura Spiska",
 		"provider": "webcamera-pl",
@@ -2072,7 +2072,7 @@
 	{
 		"id": "sk-vratna-official-page",
 		"resort": "Vrátna",
-		"camera": "Vrátna official webcams (Paseky, Chleb, and the cable-car lower station are named on third-party listings)",
+		"camera": "Vrátna – oficjalne kamery (Paseky, Chleb i dolna stacja kolei linowej wymienione na listach stron trzecich)",
 		"country": "SK",
 		"region": "Mała Fatra",
 		"provider": "resort",
@@ -2085,7 +2085,7 @@
 	{
 		"id": "sk-zivekamery-308",
 		"resort": "Jasná Nízke Tatry",
-		"camera": "Chopok West",
+		"camera": "Chopok Zachód",
 		"country": "SK",
 		"region": "Niżne Tatry",
 		"provider": "zivekamery",
@@ -2098,7 +2098,7 @@
 	{
 		"id": "sk-zivekamery-313",
 		"resort": "Jasná Nízke Tatry",
-		"camera": "Chopok East",
+		"camera": "Chopok Wschód",
 		"country": "SK",
 		"region": "Niżne Tatry",
 		"provider": "zivekamery",
@@ -2111,7 +2111,7 @@
 	{
 		"id": "sk-zivekamery-314",
 		"resort": "Jasná Nízke Tatry",
-		"camera": "Chopok — freeride zone",
+		"camera": "Chopok – strefa freeride",
 		"country": "SK",
 		"region": "Niżne Tatry",
 		"provider": "zivekamery",
@@ -2163,7 +2163,7 @@
 	{
 		"id": "sk-jasna-chopok-freeride",
 		"resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
-		"camera": "Chopok freeride zone, 1843 m",
+		"camera": "Chopok – strefa freeride, 1843 m",
 		"country": "SK",
 		"region": "Niżne Tatry",
 		"provider": "tmr",
@@ -2176,7 +2176,7 @@
 	{
 		"id": "sk-jasna-chopok-vychod",
 		"resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
-		"camera": "Chopok East, 2024 m",
+		"camera": "Chopok Wschód, 2024 m",
 		"country": "SK",
 		"region": "Niżne Tatry",
 		"provider": "tmr",
@@ -2189,7 +2189,7 @@
 	{
 		"id": "sk-jasna-chopok-west",
 		"resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
-		"camera": "Chopok West, 2024 m",
+		"camera": "Chopok Zachód, 2024 m",
 		"country": "SK",
 		"region": "Niżne Tatry",
 		"provider": "tmr",
@@ -2540,7 +2540,7 @@
 	{
 		"id": "sk-zivekamery-159",
 		"resort": "Štrbské Pleso (Tatry Mountain Resorts)",
-		"camera": "Štrbské Pleso area",
+		"camera": "Štrbské Pleso – okolica",
 		"country": "SK",
 		"region": "Tatry",
 		"provider": "zivekamery",
@@ -2592,7 +2592,7 @@
 	{
 		"id": "sk-zivekamery-306",
 		"resort": "Malino Brdo, Ružomberok",
-		"camera": "Malino Brdo — tow lift",
+		"camera": "Malino Brdo – wyciąg orczykowy",
 		"country": "SK",
 		"region": "Wielka Fatra",
 		"provider": "zivekamery",
@@ -2644,7 +2644,7 @@
 	{
 		"id": "sk-zivekamery-337",
 		"resort": "Park Snow Donovaly",
-		"camera": "Nová Hoľa — mountain rescue",
+		"camera": "Nová Hoľa – ratownictwo górskie",
 		"country": "SK",
 		"region": "Wielka Fatra",
 		"provider": "zivekamery",

@@ -18,6 +18,9 @@ function formatAjvErrors(errors: ErrorObject[] | null | undefined): string {
 		.join("; ");
 }
 
+const FORBIDDEN_CAMERA_WORD =
+	/(?<![\p{L}\p{N}_])(?:slope|station|view|top|bottom|valley|summit)(?![\p{L}\p{N}_])/iu;
+
 export function validateCameraList(
 	data: unknown,
 	validate: ValidateFunction,
@@ -32,6 +35,16 @@ export function validateCameraList(
 			return { ok: false, message: `Duplicate camera id: ${camera.id}` };
 		}
 		seen.add(camera.id);
+	}
+	for (const camera of cameras) {
+		const match = camera.camera.match(FORBIDDEN_CAMERA_WORD);
+		if (match) {
+			const word = match[0].toLowerCase();
+			return {
+				ok: false,
+				message: `Camera name has English word "${word}" (id ${camera.id}): ${camera.camera}`,
+			};
+		}
 	}
 	return { ok: true, cameras };
 }
