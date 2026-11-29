@@ -1,0 +1,2657 @@
+[
+  {
+    "id": "cz-holidayinfo-2123",
+    "resort": "Bílá",
+    "camera": "Ski Bílá",
+    "country": "CZ",
+    "region": "Beskidy Morawskie",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/bila",
+    "resortUrl": "https://www.skibila.cz/",
+    "snapshotUrl": null,
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2123"
+  },
+  {
+    "id": "cz-pustevny-hi-2121",
+    "resort": "Pustevny",
+    "camera": "Pustevny cableway (Holidayinfo camera 2121)",
+    "country": "CZ",
+    "region": "Beskidy Morawskie",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://pustevny.cz/webkamery/",
+    "resortUrl": "https://pustevny.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=swj3wwibx26gj2bx&camid=2121&outw=750",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2121"
+  },
+  {
+    "id": "cz-pustevny-hi-3160",
+    "resort": "Pustevny",
+    "camera": "Pustevny (Holidayinfo camera 3160)",
+    "country": "CZ",
+    "region": "Beskidy Morawskie",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://pustevny.cz/webkamery/",
+    "resortUrl": "https://pustevny.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=swj3wwibx26gj2bx&camid=3160&outw=600",
+    "live": null,
+    "verified": true,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/3160"
+  },
+  {
+    "id": "cz-pustevny-hvfree",
+    "resort": "Pustevny",
+    "camera": "Pustevny rozcestí",
+    "country": "CZ",
+    "region": "Beskidy Morawskie",
+    "provider": "hvfree",
+    "sourceUrl": "https://www.hvfree.net/kamery/kamera-pustevny-rozcesti/",
+    "resortUrl": "https://pustevny.cz/",
+    "snapshotUrl": "https://streaming.hvfree.net/pustevny.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "cz-holidayinfo-2079",
+    "resort": "Ramzová",
+    "camera": "Ramzová Čerňava",
+    "country": "CZ",
+    "region": "Jesioniki",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/ramz",
+    "resortUrl": "https://www.ramzova.cz/",
+    "snapshotUrl": null,
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2079"
+  },
+  {
+    "id": "cz-holidayinfo-2138",
+    "resort": "Harrachov",
+    "camera": "Harrachov",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/harr/2138",
+    "resortUrl": "https://skiareal.com/",
+    "snapshotUrl": null,
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2138"
+  },
+  {
+    "id": "cz-holidayinfo-2113",
+    "resort": "Horní Mísečky — Medvědín / Špindlerův Mlýn",
+    "camera": "Medvědín",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/medvedin/2113",
+    "resortUrl": "https://www.skiareal.cz/",
+    "snapshotUrl": null,
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2113"
+  },
+  {
+    "id": "cz-holidayinfo-2116",
+    "resort": "SkiResort ČERNÁ HORA – PEC",
+    "camera": "Černá hora",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/2116",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2116",
+    "live": null,
+    "verified": true,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2116"
+  },
+  {
+    "id": "cz-holidayinfo-2105",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
+    "camera": "Pec pod Sněžkou — Zahrádky / Sněžka area (camera 2105)",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/pec/2105",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2105",
+    "live": null,
+    "verified": true,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2105"
+  },
+  {
+    "id": "cz-holidayinfo-2150",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
+    "camera": "Pec pod Sněžkou I",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/pec/2150",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2150",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2150"
+  },
+  {
+    "id": "cz-holidayinfo-2168",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
+    "camera": "Pec pod Sněžkou II",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/pec/2168",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2168",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2168"
+  },
+  {
+    "id": "cz-holidayinfo-2304",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
+    "camera": "Pec pod Sněžkou",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/pec/2304",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2304",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2304"
+  },
+  {
+    "id": "cz-holidayinfo-3010",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
+    "camera": "Zahrádky",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/pec/3010",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=3010",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/3010"
+  },
+  {
+    "id": "cz-holidayinfo-3011",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
+    "camera": "Javor",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/pec/3011",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=3011",
+    "live": null,
+    "verified": true,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/3011"
+  },
+  {
+    "id": "cz-holidayinfo-3054",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Pec pod Sněžkou)",
+    "camera": "Hnědý vrch",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://holidayinfo.cz/cs/camera/pec/3054",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=3054",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/3054"
+  },
+  {
+    "id": "cz-holidayinfo-2064",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Velká Úpa)",
+    "camera": "Velká Úpa",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/2064",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2064",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2064"
+  },
+  {
+    "id": "cz-holidayinfo-3164",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Velká Úpa)",
+    "camera": "Pecka II",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/3164",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=3164",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/3164"
+  },
+  {
+    "id": "cz-holidayinfo-2137",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Černá hora)",
+    "camera": "Hofmanky",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/2137",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2137",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2137"
+  },
+  {
+    "id": "cz-holidayinfo-2301",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Černá hora)",
+    "camera": "Sokolská bouda",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/2301",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2301",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2301"
+  },
+  {
+    "id": "cz-holidayinfo-3116",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Černá hora)",
+    "camera": "Protěž",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/3116",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=3116",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/3116"
+  },
+  {
+    "id": "cz-holidayinfo-3152",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Černá hora)",
+    "camera": "Hofmanky (second camera)",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/3152",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=3152",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/3152"
+  },
+  {
+    "id": "cz-holidayinfo-2140",
+    "resort": "SkiResort ČERNÁ HORA – PEC (Černý Důl)",
+    "camera": "Černý Důl",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/2140",
+    "resortUrl": "https://www.skiresort.cz/",
+    "snapshotUrl": "https://exports.holidayinfo.cz/loc_cams_lastimage.php?dc=ev32mpr3piusm3mc&camid=2140",
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2140"
+  },
+  {
+    "id": "cz-spindl-official-overview",
+    "resort": "Špindlerův Mlýn",
+    "camera": "Official overview of Špindlerův Mlýn webcams (Medvědín, Svatý Petr, Hromovka, Horní Mísečky, Na Pláni, and others)",
+    "country": "CZ",
+    "region": "Karkonosze",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.spindleruv-mlyn.com/cz/webkamery/",
+    "resortUrl": "https://www.skiareal.cz/",
+    "snapshotUrl": null,
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "cz-dolnimorava-detskypark",
+    "resort": "Dolní Morava",
+    "camera": "Mamutík ski park",
+    "country": "CZ",
+    "region": "Masyw Śnieżnika",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.dolnimorava.cz/web-kamery",
+    "resortUrl": "https://www.dolnimorava.cz/",
+    "snapshotUrl": "https://kamery.services.dolnimorava.cz/kamery/detskypark.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "cz-dolnimorava-sjezdb",
+    "resort": "Dolní Morava",
+    "camera": "Slope B — finish",
+    "country": "CZ",
+    "region": "Masyw Śnieżnika",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.dolnimorava.cz/web-kamery",
+    "resortUrl": "https://www.dolnimorava.cz/",
+    "snapshotUrl": "https://kamery.services.dolnimorava.cz/kamery/Sjezdb.jpg",
+    "live": null,
+    "verified": true,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2164"
+  },
+  {
+    "id": "cz-dolnimorava-sjezdbsit",
+    "resort": "Dolní Morava",
+    "camera": "Slope B — middle",
+    "country": "CZ",
+    "region": "Masyw Śnieżnika",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.dolnimorava.cz/web-kamery",
+    "resortUrl": "https://www.dolnimorava.cz/",
+    "snapshotUrl": "https://kamery.services.dolnimorava.cz/kamery/Sjezdbsit.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "cz-dolnimorava-skalka1",
+    "resort": "Dolní Morava",
+    "camera": "Stezka v oblacích / Chata Slaměnka area",
+    "country": "CZ",
+    "region": "Masyw Śnieżnika",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.dolnimorava.cz/web-kamery",
+    "resortUrl": "https://www.dolnimorava.cz/",
+    "snapshotUrl": "https://kamery.services.dolnimorava.cz/kamery/Skalka1.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "cz-dolnimorava-slamnik",
+    "resort": "Dolní Morava",
+    "camera": "Slamník slope",
+    "country": "CZ",
+    "region": "Masyw Śnieżnika",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.dolnimorava.cz/web-kamery",
+    "resortUrl": "https://www.dolnimorava.cz/",
+    "snapshotUrl": "https://kamery.services.dolnimorava.cz/kamery/slamnik.jpg",
+    "live": null,
+    "verified": true,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2119"
+  },
+  {
+    "id": "cz-dolnimorava-vez",
+    "resort": "Dolní Morava",
+    "camera": "Sky Bridge 721 / tower",
+    "country": "CZ",
+    "region": "Masyw Śnieżnika",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.dolnimorava.cz/web-kamery",
+    "resortUrl": "https://www.dolnimorava.cz/",
+    "snapshotUrl": "https://kamery.services.dolnimorava.cz/kamery/vez.jpg",
+    "live": null,
+    "verified": true,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2163"
+  },
+  {
+    "id": "cz-holidayinfo-2169",
+    "resort": "Dolní Morava",
+    "camera": "Velký and Malý Slon slopes",
+    "country": "CZ",
+    "region": "Masyw Śnieżnika",
+    "provider": "holidayinfo",
+    "sourceUrl": "https://www.holidayinfo.cz/cz/camera/2169",
+    "resortUrl": "https://www.dolnimorava.cz/",
+    "snapshotUrl": null,
+    "live": null,
+    "verified": false,
+    "widgetUrl": "https://www.holidayinfo.cz/cz/camframe/2169"
+  },
+  {
+    "id": "pl-webcamera-jaworzyna",
+    "resort": "Jaworzyna Krynicka (PKL)",
+    "camera": "Jaworzyna Krynicka — panorama",
+    "country": "PL",
+    "region": "Beskid Sądecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://jaworzyna.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/jaworzyna-krynicka/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/jaworzyna.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://jaworzyna.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/jaworzyna"
+  },
+  {
+    "id": "pl-webcamera-jaworzyna-stok-harnas-express",
+    "resort": "Jaworzyna Krynicka (PKL)",
+    "camera": "Jaworzyna — Harnaś Express",
+    "country": "PL",
+    "region": "Beskid Sądecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://jaworzyna-stok-harnas-express.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/jaworzyna-krynicka/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/jaworzyna-stok-harnas-express.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://jaworzyna-stok-harnas-express.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/jaworzyna-stok-harnas-express"
+  },
+  {
+    "id": "pl-webcamera-jaworzyna-stok-trasa-niebieska",
+    "resort": "Jaworzyna Krynicka (PKL)",
+    "camera": "Jaworzyna — blue run 7",
+    "country": "PL",
+    "region": "Beskid Sądecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://jaworzyna-stok-trasa-niebieska.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/jaworzyna-krynicka/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/jaworzyna-stok-trasa-niebieska.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://jaworzyna-stok-trasa-niebieska.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/jaworzyna-stok-trasa-niebieska"
+  },
+  {
+    "id": "pl-webcamera-masterski-tylicz",
+    "resort": "Master-Ski Tylicz",
+    "camera": "Master-Ski Tylicz",
+    "country": "PL",
+    "region": "Beskid Sądecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://masterski-tylicz.webcamera.pl/",
+    "resortUrl": "https://master-ski.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/masterski-tylicz.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://masterski-tylicz.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/masterski-tylicz"
+  },
+  {
+    "id": "pl-webcamera-slotwinyarena",
+    "resort": "Słotwiny Arena, Krynica-Zdrój",
+    "camera": "Słotwiny Arena",
+    "country": "PL",
+    "region": "Beskid Sądecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://slotwinyarena.webcamera.pl/",
+    "resortUrl": "https://slotwinyarena.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/slotwinyarena.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://slotwinyarena.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/slotwinyarena"
+  },
+  {
+    "id": "pl-webcamera-slotwinyarena-2",
+    "resort": "Słotwiny Arena, Krynica-Zdrój",
+    "camera": "Słotwiny Arena — lower station",
+    "country": "PL",
+    "region": "Beskid Sądecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://slotwinyarena-2.webcamera.pl/",
+    "resortUrl": "https://slotwinyarena.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/slotwinyarena-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://slotwinyarena-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/slotwinyarena-2"
+  },
+  {
+    "id": "pl-webcamera-tylicz-ski1",
+    "resort": "Tylicz Ski",
+    "camera": "Tylicz Ski",
+    "country": "PL",
+    "region": "Beskid Sądecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://tylicz-ski1.webcamera.pl/",
+    "resortUrl": "https://tylicz.ski/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/tylicz-ski1.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://tylicz-ski1.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/tylicz-ski1"
+  },
+  {
+    "id": "pl-webcamera-beskidsport",
+    "resort": "Beskid Sport Arena, Szczyrk",
+    "camera": "Beskid Sport Arena — upper section",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://beskidsport.webcamera.pl/",
+    "resortUrl": "https://beskidsportarena.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/beskidsport.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://beskidsport.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/beskidsport"
+  },
+  {
+    "id": "pl-webcamera-bialy-krzyz",
+    "resort": "Biały Krzyż, Szczyrk",
+    "camera": "Biały Krzyż",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bialy-krzyz.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bialy-krzyz.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bialy-krzyz.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bialy-krzyz"
+  },
+  {
+    "id": "pl-webcamera-wisla-cienkow",
+    "resort": "Cieńków, Wisła",
+    "camera": "Cieńków",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://wisla-cienkow.webcamera.pl/",
+    "resortUrl": "https://cienkow.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/wisla-cienkow.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://wisla-cienkow.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/wisla-cienkow"
+  },
+  {
+    "id": "pl-webcamera-czantoria",
+    "resort": "Czantoria, Ustroń",
+    "camera": "Czantoria",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czantoria.webcamera.pl/",
+    "resortUrl": "https://www.czantoria.net/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/czantoria.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://czantoria.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/czantoria"
+  },
+  {
+    "id": "pl-webcamera-nowaosada",
+    "resort": "Nowa Osada, Wisła",
+    "camera": "Nowa Osada",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://nowaosada.webcamera.pl/",
+    "resortUrl": "https://nowaosada.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/nowaosada.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://nowaosada.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/nowaosada"
+  },
+  {
+    "id": "pl-webcamera-nowaosada-2",
+    "resort": "Nowa Osada, Wisła",
+    "camera": "Nowa Osada 2",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://nowaosada-2.webcamera.pl/",
+    "resortUrl": "https://nowaosada.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/nowaosada-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://nowaosada-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/nowaosada-2"
+  },
+  {
+    "id": "pl-webcamera-skolnity",
+    "resort": "Skolnity, Wisła",
+    "camera": "Skolnity",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://skolnity.webcamera.pl/",
+    "resortUrl": "https://www.skolnity.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/skolnity.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://skolnity.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/skolnity"
+  },
+  {
+    "id": "pl-webcamera-skolnity-2",
+    "resort": "Skolnity, Wisła",
+    "camera": "Skolnity 2",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://skolnity-2.webcamera.pl/",
+    "resortUrl": "https://www.skolnity.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/skolnity-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://skolnity-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/skolnity-2"
+  },
+  {
+    "id": "pl-webcamera-wisla-soszow",
+    "resort": "Soszów, Wisła",
+    "camera": "Soszów",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://wisla-soszow.webcamera.pl/",
+    "resortUrl": "https://soszow.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/wisla-soszow.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://wisla-soszow.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/wisla-soszow"
+  },
+  {
+    "id": "pl-webcamera-cos-szczyrk",
+    "resort": "Szczyrk COS Skrzyczne",
+    "camera": "COS Skrzyczne",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://cos-szczyrk.webcamera.pl/",
+    "resortUrl": "https://skrzyczne.cos.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/cos-szczyrk.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://cos-szczyrk.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/cos-szczyrk"
+  },
+  {
+    "id": "pl-szczyrk-tmr_cam_6f4413",
+    "resort": "Szczyrk Mountain Resort",
+    "camera": "Małe Skrzyczne, 1211 m",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://www.szczyrkowski.pl/en/resort/webcams-szczyrk/male-skrzyczne-1211-m-asl",
+    "resortUrl": "https://www.szczyrkowski.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/tmr_cam_6f4413.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/tmr_cam_6f4413"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-szczyrk-tmr_cam_9726a2",
+    "resort": "Szczyrk Mountain Resort",
+    "camera": "Szczyrk Gondola, 591 m",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://www.szczyrkowski.pl/en/resort/webcams-szczyrk/szczyrk-gondola-591-m-asl",
+    "resortUrl": "https://www.szczyrkowski.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/tmr_cam_9726a2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/tmr_cam_9726a2"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-szczyrk-tmr_cam_9b0145",
+    "resort": "Szczyrk Mountain Resort",
+    "camera": "Hala Skrzyczeńska II, 1000 m",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://www.szczyrkowski.pl/en/resort/webcams-szczyrk/hala-skrzyczenska-ii-1000-m-asl",
+    "resortUrl": "https://www.szczyrkowski.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/tmr_cam_9b0145.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/tmr_cam_9b0145"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-szczyrk-tmr_cam_bbce85",
+    "resort": "Szczyrk Mountain Resort",
+    "camera": "Zbójnicka Kopa, 1205 m",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://www.szczyrkowski.pl/en/resort/webcams-szczyrk/zbojnicka-kopa-1205-m-asl",
+    "resortUrl": "https://www.szczyrkowski.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/tmr_cam_bbce85.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/tmr_cam_bbce85"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-szczyrk-tmr_cam_c488d9",
+    "resort": "Szczyrk Mountain Resort",
+    "camera": "Hala Skrzyczeńska, 1000 m",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://www.szczyrkowski.pl/en/resort/webcams-szczyrk/hala-skrzyczenska-1000-m-asl",
+    "resortUrl": "https://www.szczyrkowski.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/tmr_cam_c488d9.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/tmr_cam_c488d9"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-webcamera-zwardon-ski",
+    "resort": "Zwardoń Ski",
+    "camera": "Zwardoń Ski",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://zwardon-ski.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/zwardon-ski.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://zwardon-ski.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/zwardon-ski"
+  },
+  {
+    "id": "pl-webcamera-zlotygron",
+    "resort": "Złoty Groń, Istebna",
+    "camera": "Złoty Groń",
+    "country": "PL",
+    "region": "Beskid Śląski",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://zlotygron.webcamera.pl/",
+    "resortUrl": "https://zlotygron.com/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/zlotygron.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://zlotygron.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/zlotygron"
+  },
+  {
+    "id": "pl-webcamera-cypisek-korbielow",
+    "resort": "Cypisek, Korbielów / Pilsko",
+    "camera": "Cypisek Korbielów",
+    "country": "PL",
+    "region": "Beskid Żywiecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://cypisek-korbielow.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/cypisek-korbielow.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://cypisek-korbielow.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/cypisek-korbielow"
+  },
+  {
+    "id": "pl-webcamera-zawoja",
+    "resort": "Mosorny Groń, Zawoja (PKL)",
+    "camera": "Mosorny Groń — upper station",
+    "country": "PL",
+    "region": "Beskid Żywiecki",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://zawoja.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/zawoja.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://zawoja.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/zawoja"
+  },
+  {
+    "id": "pl-webcamera-bieszczadski",
+    "resort": "Bieszczad Ski, Wańkowa",
+    "camera": "Bieszczad Ski — slope",
+    "country": "PL",
+    "region": "Bieszczady",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bieszczadski.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bieszczadski.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bieszczadski.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bieszczadski"
+  },
+  {
+    "id": "pl-webcamera-bieszczadski-gornastacja",
+    "resort": "Bieszczad Ski, Wańkowa",
+    "camera": "Bieszczad Ski — upper station",
+    "country": "PL",
+    "region": "Bieszczady",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bieszczadski-gornastacja.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bieszczadski-gornastacja.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bieszczadski-gornastacja.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bieszczadski-gornastacja"
+  },
+  {
+    "id": "pl-webcamera-swieradow",
+    "resort": "Ski & Sun Świeradów-Zdrój",
+    "camera": "Ski & Sun Świeradów-Zdrój",
+    "country": "PL",
+    "region": "Góry Izerskie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://swieradow.webcamera.pl/",
+    "resortUrl": "https://skisun.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/swieradow.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://swieradow.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/swieradow"
+  },
+  {
+    "id": "pl-webcamera-swieradow-2",
+    "resort": "Ski & Sun Świeradów-Zdrój",
+    "camera": "Ski & Sun Świeradów-Zdrój 2",
+    "country": "PL",
+    "region": "Góry Izerskie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://swieradow-2.webcamera.pl/",
+    "resortUrl": "https://skisun.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/swieradow-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://swieradow-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/swieradow-2"
+  },
+  {
+    "id": "pl-webcamera-zieleniec",
+    "resort": "Zieleniec Sport Arena",
+    "camera": "Zieleniec Sport Arena",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://zieleniec.webcamera.pl/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/zieleniec.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://zieleniec.webcamera.pl/"
+    },
+    "verified": true,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/zieleniec"
+  },
+  {
+    "id": "pl-webcamera-zieleniec-2",
+    "resort": "Zieleniec Sport Arena",
+    "camera": "Zieleniec — lower section",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://zieleniec-2.webcamera.pl/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/zieleniec-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://zieleniec-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/zieleniec-2"
+  },
+  {
+    "id": "pl-zieleniec-yt-NlYLpTWWJy0",
+    "resort": "Zieleniec Sport Arena",
+    "camera": "Mieszko / additional YouTube embed on the official page",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "youtube",
+    "sourceUrl": "https://zieleniec.pl/kamery/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/embed/NlYLpTWWJy0"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-zieleniec-yt-tDpvTonSkHI",
+    "resort": "Zieleniec Sport Arena",
+    "camera": "Mieszko — YouTube live or video (official page embed)",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "youtube",
+    "sourceUrl": "https://zieleniec.pl/kamery/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/embed/tDpvTonSkHI"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-webcamera-antki-zieleniec",
+    "resort": "Zieleniec Sport Arena (Antki)",
+    "camera": "Antki",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://antki-zieleniec.webcamera.pl/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/antki-zieleniec.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://antki-zieleniec.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/antki-zieleniec"
+  },
+  {
+    "id": "pl-webcamera-zieleniec-bartus",
+    "resort": "Zieleniec Sport Arena (Bartuś)",
+    "camera": "Bartuś",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://zieleniec-bartus.webcamera.pl/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/zieleniec-bartus.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://zieleniec-bartus.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/zieleniec-bartus"
+  },
+  {
+    "id": "pl-webcamera-diament-zieleniec",
+    "resort": "Zieleniec Sport Arena (Diament)",
+    "camera": "Diament",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://diament-zieleniec.webcamera.pl/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/diament-zieleniec.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://diament-zieleniec.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/diament-zieleniec"
+  },
+  {
+    "id": "pl-webcamera-grapa-zieleniec",
+    "resort": "Zieleniec Sport Arena (Grapa)",
+    "camera": "Grapa — upper station",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://grapa-zieleniec.webcamera.pl/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/grapa-zieleniec.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://grapa-zieleniec.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/grapa-zieleniec"
+  },
+  {
+    "id": "pl-webcamera-gryglowka-zieleniec",
+    "resort": "Zieleniec Sport Arena (Gryglówka)",
+    "camera": "Gryglówka",
+    "country": "PL",
+    "region": "Góry Orlickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://gryglowka-zieleniec.webcamera.pl/",
+    "resortUrl": "https://zieleniec.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/gryglowka-zieleniec.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://gryglowka-zieleniec.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/gryglowka-zieleniec"
+  },
+  {
+    "id": "pl-webcamera-karpacz-bialyjar",
+    "resort": "Karpacz Biały Jar (Winterpol)",
+    "camera": "Biały Jar — slope",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://karpacz-bialyjar.webcamera.pl/",
+    "resortUrl": "https://winterpol.eu/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/karpacz-bialyjar.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://karpacz-bialyjar.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/karpacz-bialyjar"
+  },
+  {
+    "id": "pl-webcamera-karpacz-bialyjar-2",
+    "resort": "Karpacz Biały Jar (Winterpol)",
+    "camera": "Biały Jar — magic carpet",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://karpacz-bialyjar-2.webcamera.pl/",
+    "resortUrl": "https://winterpol.eu/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/karpacz-bialyjar-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://karpacz-bialyjar-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/karpacz-bialyjar-2"
+  },
+  {
+    "id": "pl-karpacz-infoo-09a04d0e",
+    "resort": "Karpacz Ski Arena",
+    "camera": "View from the upper lift station (second camera)",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "infoo",
+    "sourceUrl": "https://karpaczskiarena.pl/webcam/",
+    "resortUrl": "https://karpaczskiarena.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "iframe",
+      "url": "https://stream.infoo.net/09a04d0e-bf32-4578-90ad-eac95666b522.html"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-karpacz-infoo-1c78a3fc",
+    "resort": "Karpacz Ski Arena",
+    "camera": "Lift Jan",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "infoo",
+    "sourceUrl": "https://karpaczskiarena.pl/webcam/",
+    "resortUrl": "https://karpaczskiarena.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "iframe",
+      "url": "https://stream.infoo.net/1c78a3fc-8c68-4633-80cc-ccc119e0018e.html"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-karpacz-infoo-3e792a9d",
+    "resort": "Karpacz Ski Arena",
+    "camera": "Lift Euro",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "infoo",
+    "sourceUrl": "https://karpaczskiarena.pl/webcam/",
+    "resortUrl": "https://karpaczskiarena.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "iframe",
+      "url": "https://stream.infoo.net/3e792a9d-743d-487e-805c-30af286d0776.html"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-karpacz-infoo-72e1da85",
+    "resort": "Karpacz Ski Arena",
+    "camera": "View from the upper lift station",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "infoo",
+    "sourceUrl": "https://karpaczskiarena.pl/webcam/",
+    "resortUrl": "https://karpaczskiarena.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "iframe",
+      "url": "https://stream.infoo.net/72e1da85-3f31-41c5-ac10-671f10d3af49.html"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-karpacz-infoo-ac3adeac",
+    "resort": "Karpacz Ski Arena",
+    "camera": "Magic carpet",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "infoo",
+    "sourceUrl": "https://karpaczskiarena.pl/webcam/",
+    "resortUrl": "https://karpaczskiarena.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "iframe",
+      "url": "https://stream.infoo.net/ac3adeac-f8b2-4a50-9510-ea8f07bb1d2e.html"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-karpacz-infoo-c329e78a",
+    "resort": "Karpacz Ski Arena",
+    "camera": "View from the bottom station",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "infoo",
+    "sourceUrl": "https://karpaczskiarena.pl/webcam/",
+    "resortUrl": "https://karpaczskiarena.pl/",
+    "snapshotUrl": null,
+    "live": {
+      "kind": "iframe",
+      "url": "https://stream.infoo.net/c329e78a-b563-433c-b991-2dd406e92d06.html"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-webcamera-karpacz-ski-arena",
+    "resort": "Karpacz Ski Arena",
+    "camera": "Karpacz Ski Arena — lower station (WebCamera page)",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://karpacz-ski-arena.webcamera.pl/",
+    "resortUrl": "https://karpaczskiarena.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/karpacz-ski-arena.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://karpacz-ski-arena.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/karpacz-ski-arena"
+  },
+  {
+    "id": "pl-webcamera-macius-karpacz",
+    "resort": "Maciuś, Karpacz",
+    "camera": "Maciuś",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://macius-karpacz.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/macius-karpacz.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://macius-karpacz.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/macius-karpacz"
+  },
+  {
+    "id": "pl-webcamera-sudetylift",
+    "resort": "Ski Arena Szrenica, Szklarska Poręba",
+    "camera": "Szrenica — Ski Arena",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://sudetylift.webcamera.pl/",
+    "resortUrl": "https://www.sudety-lift.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/sudetylift.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://sudetylift.webcamera.pl/"
+    },
+    "verified": true,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/sudetylift"
+  },
+  {
+    "id": "pl-webcamera-sudetylift-gora",
+    "resort": "Ski Arena Szrenica, Szklarska Poręba",
+    "camera": "Szrenica — upper area",
+    "country": "PL",
+    "region": "Karkonosze",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://sudetylift-gora.webcamera.pl/",
+    "resortUrl": "https://www.sudety-lift.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/sudetylift-gora.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://sudetylift-gora.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/sudetylift-gora"
+  },
+  {
+    "id": "pl-czarnagora-player-53a2ce",
+    "resort": "Czarna Góra Resort, Sienna",
+    "camera": "Lower section of run B",
+    "country": "PL",
+    "region": "Masyw Śnieżnika",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czarnagora.pl/kamery",
+    "resortUrl": "https://czarnagora.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/czarnagora_cam_53a2ce.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/czarnagora_cam_53a2ce"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-czarnagora-player-8569b4",
+    "resort": "Czarna Góra Resort, Sienna",
+    "camera": "Panorama from Luxtorpeda",
+    "country": "PL",
+    "region": "Masyw Śnieżnika",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czarnagora.pl/kamery",
+    "resortUrl": "https://czarnagora.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/czarnagora_cam_8569b4.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/czarnagora_cam_8569b4"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-czarnagora-player-f9c7c1",
+    "resort": "Czarna Góra Resort, Sienna",
+    "camera": "Luxtorpeda upper station",
+    "country": "PL",
+    "region": "Masyw Śnieżnika",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czarnagora.pl/kamery",
+    "resortUrl": "https://czarnagora.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/czarnagora_cam_f9c7c1.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/czarnagora_cam_f9c7c1"
+    },
+    "verified": true
+  },
+  {
+    "id": "pl-webcamera-czarna-gora-kamera-panorama",
+    "resort": "Czarna Góra Resort, Sienna",
+    "camera": "Czarna Góra — Luxtorpeda panorama (WebCamera page)",
+    "country": "PL",
+    "region": "Masyw Śnieżnika",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czarna-gora-kamera-panorama.webcamera.pl/",
+    "resortUrl": "https://czarnagora.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/czarna-gora-kamera-panorama.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://czarna-gora-kamera-panorama.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/czarna-gora-kamera-panorama"
+  },
+  {
+    "id": "pl-webcamera-czarnagora",
+    "resort": "Czarna Góra Resort, Sienna",
+    "camera": "Czarna Góra Resort",
+    "country": "PL",
+    "region": "Masyw Śnieżnika",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czarnagora.webcamera.pl/",
+    "resortUrl": "https://czarnagora.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/czarnagora.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://czarnagora.webcamera.pl/"
+    },
+    "verified": true,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/czarnagora"
+  },
+  {
+    "id": "pl-webcamera-czorsztyn-ski",
+    "resort": "Czorsztyn-Ski, Kluszkowce",
+    "camera": "Czorsztyn-Ski",
+    "country": "PL",
+    "region": "Pieniny",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czorsztyn-ski.webcamera.pl/",
+    "resortUrl": "https://czorsztyn-ski.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/czorsztyn-ski.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://czorsztyn-ski.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/czorsztyn-ski"
+  },
+  {
+    "id": "pl-webcamera-czorsztyn-ski-2",
+    "resort": "Czorsztyn-Ski, Kluszkowce",
+    "camera": "Czorsztyn-Ski 2",
+    "country": "PL",
+    "region": "Pieniny",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czorsztyn-ski-2.webcamera.pl/",
+    "resortUrl": "https://czorsztyn-ski.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/czorsztyn-ski-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://czorsztyn-ski-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/czorsztyn-ski-2"
+  },
+  {
+    "id": "pl-webcamera-szczawnica-palenica",
+    "resort": "Palenica, Szczawnica (PKL)",
+    "camera": "Palenica — slope",
+    "country": "PL",
+    "region": "Pieniny",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://szczawnica-palenica.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/szczawnica-palenica.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://szczawnica-palenica.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/szczawnica-palenica"
+  },
+  {
+    "id": "pl-webcamera-czarnow-ski",
+    "resort": "Czarnów Ski",
+    "camera": "Czarnów Ski",
+    "country": "PL",
+    "region": "Rudawy Janowickie",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://czarnow-ski.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/czarnow-ski.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://czarnow-ski.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/czarnow-ski"
+  },
+  {
+    "id": "pl-webcamera-bania-stok",
+    "resort": "Bania Ski & Fun, Białka Tatrzańska",
+    "camera": "Bania — slope",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bania-stok.webcamera.pl/",
+    "resortUrl": "https://bania.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bania-stok.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bania-stok.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bania-stok"
+  },
+  {
+    "id": "pl-webcamera-bialka-bania1",
+    "resort": "Bania Ski & Fun, Białka Tatrzańska",
+    "camera": "Bania — resort and hotel view",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bialka-bania1.webcamera.pl/",
+    "resortUrl": "https://bania.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bialka-bania1.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bialka-bania1.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bialka-bania1"
+  },
+  {
+    "id": "pl-webcamera-butorowy-wierch",
+    "resort": "Gubałówka / Butorowy Wierch (PKL Zakopane)",
+    "camera": "Butorowy Wierch",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://butorowy-wierch.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/butorowy-wierch.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://butorowy-wierch.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/butorowy-wierch"
+  },
+  {
+    "id": "pl-webcamera-harenda",
+    "resort": "Harenda, Zakopane",
+    "camera": "Harenda",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://harenda.webcamera.pl/",
+    "resortUrl": "https://www.harenda.com.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/harenda.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://harenda.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/harenda"
+  },
+  {
+    "id": "pl-webcamera-harenda-2",
+    "resort": "Harenda, Zakopane",
+    "camera": "Harenda 2",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://harenda-2.webcamera.pl/",
+    "resortUrl": "https://www.harenda.com.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/harenda-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://harenda-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/harenda-2"
+  },
+  {
+    "id": "pl-webcamera-jurgow",
+    "resort": "Jurgów Ski",
+    "camera": "Jurgów Ski",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://jurgow.webcamera.pl/",
+    "resortUrl": "https://www.jurgow.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/jurgow.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://jurgow.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/jurgow"
+  },
+  {
+    "id": "pl-webcamera-jurgow-2",
+    "resort": "Jurgów Ski",
+    "camera": "Jurgów Ski 2",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://jurgow-2.webcamera.pl/",
+    "resortUrl": "https://www.jurgow.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/jurgow-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://jurgow-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/jurgow-2"
+  },
+  {
+    "id": "pl-webcamera-jurgow-ski-gorna-stacja",
+    "resort": "Jurgów Ski",
+    "camera": "Jurgów Ski — upper station",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://jurgow-ski-gorna-stacja.webcamera.pl/",
+    "resortUrl": "https://www.jurgow.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/jurgow-ski-gorna-stacja.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://jurgow-ski-gorna-stacja.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/jurgow-ski-gorna-stacja"
+  },
+  {
+    "id": "pl-webcamera-bialka-kaniowka",
+    "resort": "Kaniówka, Białka Tatrzańska",
+    "camera": "Kaniówka — slope",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bialka-kaniowka.webcamera.pl/",
+    "resortUrl": "https://kaniowka.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bialka-kaniowka.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bialka-kaniowka.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bialka-kaniowka"
+  },
+  {
+    "id": "pl-webcamera-kaniowka-stok",
+    "resort": "Kaniówka, Białka Tatrzańska",
+    "camera": "Kaniówka — upper station",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://kaniowka-stok.webcamera.pl/",
+    "resortUrl": "https://kaniowka.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/kaniowka-stok.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://kaniowka-stok.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/kaniowka-stok"
+  },
+  {
+    "id": "pl-webcamera-kasprowy",
+    "resort": "Kasprowy Wierch (PKL Zakopane)",
+    "camera": "Kasprowy Wierch",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://kasprowy.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/kasprowy.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://kasprowy.webcamera.pl/"
+    },
+    "verified": true,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/kasprowy"
+  },
+  {
+    "id": "pl-webcamera-kasprowy-gasienicowa",
+    "resort": "Kasprowy Wierch (PKL Zakopane)",
+    "camera": "Kasprowy Wierch — Gąsienicowa Valley",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://kasprowy-gasienicowa.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/kasprowy-gasienicowa.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://kasprowy-gasienicowa.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/kasprowy-gasienicowa"
+  },
+  {
+    "id": "pl-webcamera-kasprowy-wierch",
+    "resort": "Kasprowy Wierch (PKL Zakopane)",
+    "camera": "Kasprowy Wierch — cable car",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://kasprowy-wierch.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/kasprowy-wierch.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://kasprowy-wierch.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/kasprowy-wierch"
+  },
+  {
+    "id": "pl-webcamera-kasprowy4",
+    "resort": "Kasprowy Wierch (PKL Zakopane)",
+    "camera": "Kasprowy Wierch — live view 4",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://kasprowy4.webcamera.pl/",
+    "resortUrl": "https://www.pkl.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/kasprowy4.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://kasprowy4.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/kasprowy4"
+  },
+  {
+    "id": "pl-bialka-official-iv",
+    "resort": "Kotelnica Białczańska",
+    "camera": "Upper station of chairlift IV",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "resort",
+    "sourceUrl": "https://bialkatatrzanska.pl/kamery/",
+    "resortUrl": "https://bialkatatrzanska.pl/",
+    "snapshotUrl": "https://bialkatatrzanska.pl/static-cameras/stacja-gorna-kolej-nr-iv.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "pl-bialka-official-ix",
+    "resort": "Kotelnica Białczańska",
+    "camera": "Upper station of chairlift IX",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "resort",
+    "sourceUrl": "https://bialkatatrzanska.pl/kamery/",
+    "resortUrl": "https://bialkatatrzanska.pl/",
+    "snapshotUrl": "https://bialkatatrzanska.pl/static-cameras/stacja-gorna-kolej-nr-ix.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-bialka-official-viii",
+    "resort": "Kotelnica Białczańska",
+    "camera": "Upper station of chairlift VIII",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "resort",
+    "sourceUrl": "https://bialkatatrzanska.pl/kamery/",
+    "resortUrl": "https://bialkatatrzanska.pl/",
+    "snapshotUrl": "https://bialkatatrzanska.pl/static-cameras/stacja-gorna-kolej-nr-viii.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-bialka-player-kotelnica_cam_0b240f",
+    "resort": "Kotelnica Białczańska",
+    "camera": "Kotelnica — Remiaszów or additional live view",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bialkatatrzanska.pl/kamery/",
+    "resortUrl": "https://bialkatatrzanska.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/kotelnica_cam_0b240f.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/kotelnica_cam_0b240f"
+    },
+    "verified": false
+  },
+  {
+    "id": "pl-bialka-player-kotelnica_cam_d105f8",
+    "resort": "Kotelnica Białczańska",
+    "camera": "Kotelnica — Jankulakowski Wierch or additional live view",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bialkatatrzanska.pl/kamery/",
+    "resortUrl": "https://bialkatatrzanska.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/kotelnica_cam_d105f8.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/kotelnica_cam_d105f8"
+    },
+    "verified": false
+  },
+  {
+    "id": "pl-bialka-player-kotelnica_cam_ea8e3d",
+    "resort": "Kotelnica Białczańska",
+    "camera": "Kotelnica — Pasieka Express or additional live view",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bialkatatrzanska.pl/kamery/",
+    "resortUrl": "https://bialkatatrzanska.pl/",
+    "snapshotUrl": "https://imageserver.webcamera.pl/miniaturki/kotelnica_cam_ea8e3d.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://player.webcamera.pl/kotelnica_cam_ea8e3d"
+    },
+    "verified": false
+  },
+  {
+    "id": "pl-webcamera-bialkatatrzanska",
+    "resort": "Kotelnica Białczańska",
+    "camera": "Kotelnica",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bialkatatrzanska.webcamera.pl/",
+    "resortUrl": "https://bialkatatrzanska.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bialkatatrzanska.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bialkatatrzanska.webcamera.pl/"
+    },
+    "verified": true,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bialkatatrzanska"
+  },
+  {
+    "id": "pl-webcamera-szymoszkowa",
+    "resort": "Polana Szymoszkowa, Zakopane",
+    "camera": "Polana Szymoszkowa",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://szymoszkowa.webcamera.pl/",
+    "resortUrl": "https://www.szymoszkowa.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/szymoszkowa.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://szymoszkowa.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/szymoszkowa"
+  },
+  {
+    "id": "pl-webcamera-szymoszkowa-2",
+    "resort": "Polana Szymoszkowa, Zakopane",
+    "camera": "Polana Szymoszkowa 2",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://szymoszkowa-2.webcamera.pl/",
+    "resortUrl": "https://www.szymoszkowa.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/szymoszkowa-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://szymoszkowa-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/szymoszkowa-2"
+  },
+  {
+    "id": "pl-webcamera-rusinski",
+    "resort": "Rusiń-Ski, Bukowina Tatrzańska",
+    "camera": "Rusiń-Ski — upper station",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://rusinski.webcamera.pl/",
+    "resortUrl": "https://rusinski.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/rusinski.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://rusinski.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/rusinski"
+  },
+  {
+    "id": "pl-webcamera-rusinski-2",
+    "resort": "Rusiń-Ski, Bukowina Tatrzańska",
+    "camera": "Rusiń-Ski 2",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://rusinski-2.webcamera.pl/",
+    "resortUrl": "https://rusinski.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/rusinski-2.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://rusinski-2.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/rusinski-2"
+  },
+  {
+    "id": "pl-topr-czgr",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Czarna Góra — High Tatras panorama",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/czgr.jpeg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "pl-topr-dch2",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Chochołowska Valley II — view of Kominiarski Wierch",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/dch2.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-topr-dcho",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Chochołowska Valley I",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/dcho.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-topr-hala",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Hala Gąsienicowa I — view of Granaty",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/hala.jpeg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "pl-topr-hgkw",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Hala Gąsienicowa II — view of Kasprowy Wierch",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/hgkw.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-topr-kscw",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Kościelisko — view of Czerwone Wierchy",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/kscw.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-topr-kwgr",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Kasprowy Wierch II — view of Czerwone Wierchy",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/kwgr.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-topr-kwgs",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Kasprowy Wierch I",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/kwgs.jpeg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "pl-topr-momn",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Morskie Oko II — view of Mnich",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/momn.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-topr-mors",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Morskie Oko I — view of Rysy",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/mors.jpeg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "pl-topr-psdb",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Five Polish Lakes II — view of Granaty",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/psdb.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-topr-psps",
+    "resort": "Tatra mountains (TOPR monitoring, not a ski-area operator)",
+    "camera": "Five Polish Lakes I — view of Przedni Staw",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "topr",
+    "sourceUrl": "https://pogoda.topr.pl/",
+    "resortUrl": "https://www.topr.pl/",
+    "snapshotUrl": "https://pogoda.topr.pl/download/current/psps.jpeg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "pl-webcamera-witow-ski",
+    "resort": "Witów Ski",
+    "camera": "Witów Ski",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://witow-ski.webcamera.pl/",
+    "resortUrl": "https://witow-ski.pl/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/witow-ski.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://witow-ski.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/witow-ski"
+  },
+  {
+    "id": "pl-webcamera-zebra",
+    "resort": "Zebra Ski, Białka Tatrzańska",
+    "camera": "Zebra Ski",
+    "country": "PL",
+    "region": "Tatry",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://zebra.webcamera.pl/",
+    "resortUrl": null,
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/zebra.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://zebra.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/zebra"
+  },
+  {
+    "id": "sk-webcamera-bachledova",
+    "resort": "Bachledka Ski & Sun",
+    "camera": "Bachledka",
+    "country": "SK",
+    "region": "Magura Spiska",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bachledova.webcamera.pl/",
+    "resortUrl": "https://www.bachledka.sk/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bachledova.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bachledova.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bachledova"
+  },
+  {
+    "id": "sk-webcamera-bachledova-dolina",
+    "resort": "Bachledka Ski & Sun",
+    "camera": "Bachledka — Bachledova dolina",
+    "country": "SK",
+    "region": "Magura Spiska",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bachledova-dolina.webcamera.pl/",
+    "resortUrl": "https://www.bachledka.sk/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bachledova-dolina.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bachledova-dolina.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bachledova-dolina"
+  },
+  {
+    "id": "sk-webcamera-bachledova-jeziersko",
+    "resort": "Bachledka Ski & Sun",
+    "camera": "Bachledka — Jezersko",
+    "country": "SK",
+    "region": "Magura Spiska",
+    "provider": "webcamera-pl",
+    "sourceUrl": "https://bachledova-jeziersko.webcamera.pl/",
+    "resortUrl": "https://www.bachledka.sk/",
+    "snapshotUrl": "https://static.webcamera.pl/camsbig/bachledova-jeziersko.jpg",
+    "live": {
+      "kind": "iframe",
+      "url": "https://bachledova-jeziersko.webcamera.pl/"
+    },
+    "verified": false,
+    "widgetUrl": "https://imageserver.webcamera.pl/umiesc/bachledova-jeziersko"
+  },
+  {
+    "id": "sk-vratna-official-page",
+    "resort": "Vrátna",
+    "camera": "Vrátna official webcams (Paseky, Chleb, and the cable-car lower station are named on third-party listings)",
+    "country": "SK",
+    "region": "Mała Fatra",
+    "provider": "resort",
+    "sourceUrl": "https://vratna.sk/webkamery/",
+    "resortUrl": "https://vratna.sk/",
+    "snapshotUrl": null,
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-308",
+    "resort": "Jasná Nízke Tatry",
+    "camera": "Chopok West",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/308-chopok-zapad",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/308.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-313",
+    "resort": "Jasná Nízke Tatry",
+    "camera": "Chopok East",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/313-chopok-vychod",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/313.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-zivekamery-314",
+    "resort": "Jasná Nízke Tatry",
+    "camera": "Chopok — freeride zone",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/314-chopok-freeride-zone",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/webcams/FREECHOP-l.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-zivekamery-335",
+    "resort": "Jasná Nízke Tatry",
+    "camera": "Vyhliadka, Jasná",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/335-vyhliadka",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/webcams/VYHL-l.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-biela-put",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Biela Púť, 1117 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/biela-put-1117-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-18-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-brhliska-1423",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Brhliská, 1423 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/brhliska-1423-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://tmr-dwh.b-cdn.net/api/v2/file-fetch/uploads/cams/cam-32.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-chopok-freeride",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Chopok freeride zone, 1843 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/chopok-freeride-zone-1843-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://tmr-dwh.b-cdn.net/api/v2/file-fetch/uploads/cams/cam-80.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-chopok-vychod",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Chopok East, 2024 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/chopok-vychod-2024-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-54-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-chopok-west",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Chopok West, 2024 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/chopok-west-2024-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-60.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-konsky-grun",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Konský Grúň, 1843 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/konsky-grun-1843-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-68.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-kosodrevina-1488",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Kosodrevina, 1488 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/kosodrevina-1488-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-33-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-krupova-1084",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Krupová, 1084 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/krupova-1084-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-75.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-lucky-943",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Lúčky, 943 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/lucky-943-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-7.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-lukova-1670",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Luková, 1670 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/lukova-1670-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-70-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-predne-derese",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Predné Dereše, 1646 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/predne-derese-1646-m-n-m",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://tmr-dwh.b-cdn.net/api/v2/file-fetch/uploads/cams/cam-50.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-priehyba-1342",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Priehyba, 1342 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/priehyba-1342-m-n-m",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-24.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-rovna-hola",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Rovná Hoľa, 1491 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/rovna-hola-1491-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://tmr-dwh.b-cdn.net/api/v2/file-fetch/uploads/cams/cam-203.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-srdiecko-1210",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Srdiečko, 1210 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/srdiecko-1210-mnm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-34.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-vyhliadka-1287",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Vyhliadka, 1287 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/vyhliadka-1287-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-105.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-zadne-derese",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Zadné Dereše, 1470 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/zadne-derese-1470-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-198.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-zahradky-1028",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Záhradky, 1028 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/zahradky-1028-m-nm",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-67-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-jasna-zahradky-i",
+    "resort": "Jasná Nízke Tatry (Tatry Mountain Resorts)",
+    "camera": "Záhradky I, 1028 m",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.jasna.sk/en/resort/resort-info/webcameras/zahradky-i-1028-m-nm-2",
+    "resortUrl": "https://www.jasna.sk/",
+    "snapshotUrl": "https://cdn-dwh.tmr.sk/api/v2/file-fetch/uploads/cams/cam-2.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-zivekamery-292",
+    "resort": "Žiarce, Pavčina Lehota",
+    "camera": "Fun Park Žiarce",
+    "country": "SK",
+    "region": "Niżne Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/292-fun-park-ziarce",
+    "resortUrl": null,
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/292.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-353",
+    "resort": "Kubínska hoľa",
+    "camera": "Kubínska hoľa",
+    "country": "SK",
+    "region": "Orawa",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/353-kubinska-hola",
+    "resortUrl": null,
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/353.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-355",
+    "resort": "Kubínska hoľa",
+    "camera": "Kubínska hoľa II",
+    "country": "SK",
+    "region": "Orawa",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/355-kubinska-hola-ii",
+    "resortUrl": null,
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/355.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-vt-hrebienok-i",
+    "resort": "Starý Smokovec (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Hrebienok I, 1285 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/hrebienok-i-1285-m-nm",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-43-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-vt-hrebienok-ii",
+    "resort": "Starý Smokovec (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Hrebienok II, 1285 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/hrebienok-ii-1285-m-nm",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-71-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-zivekamery-333",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts)",
+    "camera": "Lomnický štít panorama",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/333-lomnickytit-panorama",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/333.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-339",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts)",
+    "camera": "Lomnické sedlo",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/339-lomnicke-sedlo",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/339.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-341",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts)",
+    "camera": "Tatranská Lomnica panorama",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/341-tatranska-lomnica-panorama",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/341.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-vt-lomnicke-sedlo",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Lomnické sedlo, 2190 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/lomnicke-sedlo-2190-m-nm",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-76-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-vt-lomnicky-stit",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Lomnický štít, 2634 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/lomnicky-stit-2634-m-nm-1",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-9-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-vt-skalnate-pleso",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Skalnaté pleso II, 1751 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/skalnate-pleso-ii-1751-m-nm",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-65-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-vt-start-1173",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Štart, Tatranská Lomnica, 1173 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/start-1173-m-nm",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-35-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-vt-tatranska-lomnica",
+    "resort": "Tatranská Lomnica (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Tatranská Lomnica, 904 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/tatranska-lomnica-904-m-nm",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-36-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-zivekamery-159",
+    "resort": "Štrbské Pleso (Tatry Mountain Resorts)",
+    "camera": "Štrbské Pleso area",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/159-areal-strbske-pleso",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/159.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-343",
+    "resort": "Štrbské Pleso (Tatry Mountain Resorts)",
+    "camera": "Štrbské Pleso panorama",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/343-strbske-pleso-panorama",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/343.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-vt-solisko-1814",
+    "resort": "Štrbské Pleso (Tatry Mountain Resorts, High Tatras)",
+    "camera": "Solisko, 1814 m",
+    "country": "SK",
+    "region": "Tatry",
+    "provider": "tmr",
+    "sourceUrl": "https://www.vt.sk/en/resort/resort-info/webcameras/solisko-1814-m-nm",
+    "resortUrl": "https://www.vt.sk/",
+    "snapshotUrl": "https://meteo.tmr.sk/api/v2/files/uploads/cams/cam-55-320.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-zivekamery-171",
+    "resort": "Malino Brdo, Ružomberok",
+    "camera": "Malino Brdo panorama",
+    "country": "SK",
+    "region": "Wielka Fatra",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/171-malino-brdo-panorama",
+    "resortUrl": "https://www.skiparkruhomberok.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/171.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-306",
+    "resort": "Malino Brdo, Ružomberok",
+    "camera": "Malino Brdo — tow lift",
+    "country": "SK",
+    "region": "Wielka Fatra",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/306-malino-brdo-vlek",
+    "resortUrl": "https://www.skiparkruhomberok.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/306.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-150",
+    "resort": "Park Snow Donovaly",
+    "camera": "Donovaly Funpark",
+    "country": "SK",
+    "region": "Wielka Fatra",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/150-donovaly-funpark",
+    "resortUrl": "https://www.parksnow.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/150.jpg",
+    "live": null,
+    "verified": true
+  },
+  {
+    "id": "sk-zivekamery-169",
+    "resort": "Park Snow Donovaly",
+    "camera": "Donovaly Záhradište",
+    "country": "SK",
+    "region": "Wielka Fatra",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/169-donovaly-zahradiste",
+    "resortUrl": "https://www.parksnow.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/169.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-269",
+    "resort": "Park Snow Donovaly",
+    "camera": "Donovaly Park Snow",
+    "country": "SK",
+    "region": "Wielka Fatra",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/269-donovaly-parksnow",
+    "resortUrl": "https://www.parksnow.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/269.jpg",
+    "live": null,
+    "verified": false
+  },
+  {
+    "id": "sk-zivekamery-337",
+    "resort": "Park Snow Donovaly",
+    "camera": "Nová Hoľa — mountain rescue",
+    "country": "SK",
+    "region": "Wielka Fatra",
+    "provider": "zivekamery",
+    "sourceUrl": "https://www.zivekamery.sk/webkamera-live/337-nova-hola-horska-zachranna-sluzba",
+    "resortUrl": "https://www.parksnow.sk/",
+    "snapshotUrl": "https://www.zivekamery.sk/images/nahlad/337.jpg",
+    "live": null,
+    "verified": false
+  }
+]
