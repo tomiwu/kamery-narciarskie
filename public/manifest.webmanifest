@@ -1,0 +1,14 @@
+{
+	"name": "Kamery narciarskie",
+	"display": "standalone",
+	"theme_color": "#121418",
+	"background_color": "#121418",
+	"icons": [
+		{
+			"src": "icon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "any"
+		}
+	]
+}

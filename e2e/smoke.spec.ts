@@ -13,6 +13,12 @@ test("shows title and camera count", async ({ page }) => {
 	await expect(page.getByText("Kamer: 4")).toBeVisible();
 });
 
+test("links the web app manifest", async ({ page }) => {
+	await page.goto("/");
+	const manifest = page.locator('link[rel="manifest"]');
+	await expect(manifest).toHaveAttribute("href", "/manifest.webmanifest");
+});
+
 test("grid tiles order, source links and images", async ({ page }) => {
 	await page.goto("/");
 

@@ -9,11 +9,22 @@ Ski resort webcams in Poland, Slovakia and Czechia on one page. Personal use onl
 
 Needs Node.js 26.
 
+Install Node 26 with Homebrew:
+
+```sh
+brew install node@26
+```
+
+In the project folder:
+
 ```sh
 npm ci
-npm run build
-npm run serve   # http://localhost:4321/ and http://<mac-ip>:4321/ in the home network
+npm start
 ```
+
+The terminal prints LAN URLs such as `http://192.168.x.x:4321/`. On the phone (same Wi-Fi), open that URL in Safari. Use **Share → Add to Home Screen** to pin the page. The manifest gives a dark, standalone icon.
+
+Stop the server with **Ctrl+C** in the terminal where `npm start` runs.
 
 ## Checks
 
