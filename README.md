@@ -22,7 +22,7 @@ npm ci
 npm start
 ```
 
-The terminal prints LAN URLs such as `http://192.168.x.x:4321/`. On the phone (same Wi‑Fi), open that URL in Safari. Use **Share → Add to Home Screen** to pin the page. The manifest gives a dark, standalone icon.
+The terminal prints LAN URLs such as `http://192.168.x.x:4321/`. On the phone (same Wi-Fi), open that URL in Safari. Use **Share → Add to Home Screen** to pin the page. The manifest gives a dark, standalone icon.
 
 Stop the server with **Ctrl+C** in the terminal where `npm start` runs.
 

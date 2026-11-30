@@ -1,29 +1,23 @@
-import type { NetworkInterfaceInfo } from "node:os";
-
-export type NetworkInterfaces = Record<
-	string,
-	NetworkInterfaceInfo[] | undefined
->;
-
-function isPublicIpv4(info: NetworkInterfaceInfo): boolean {
-	return info.family === "IPv4" && !info.internal;
+interface AddressInfo {
+	address: string;
+	family: string;
+	internal: boolean;
 }
 
-/** Build `http://<ipv4>:<port>/` for each non-internal IPv4 on the machine. */
-export function lanUrls(interfaces: NetworkInterfaces, port: number): string[] {
+export function lanUrls(
+	interfaces: Readonly<Record<string, readonly AddressInfo[] | undefined>>,
+	port: number,
+): string[] {
 	const urls: string[] = [];
 
 	for (const entries of Object.values(interfaces)) {
-		if (!entries) {
-			continue;
-		}
-		for (const info of entries) {
-			if (isPublicIpv4(info)) {
+		for (const info of entries ?? []) {
+			if (info.family === "IPv4" && !info.internal) {
 				urls.push(`http://${info.address}:${port}/`);
 			}
 		}
 	}
 
-	urls.sort((a, b) => a.localeCompare(b));
+	urls.sort();
 	return urls;
 }

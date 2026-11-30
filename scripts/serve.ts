@@ -1,12 +1,11 @@
 import { spawn } from "node:child_process";
 import { networkInterfaces } from "node:os";
-import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { lanUrls } from "../src/lib/lan.js";
 
 const port = 4321;
-const distDir = resolve(fileURLToPath(new URL("..", import.meta.url)), "dist");
+const distDir = fileURLToPath(new URL("../dist", import.meta.url));
 
 const urls = lanUrls(networkInterfaces(), port);
 if (urls.length === 0) {
@@ -22,7 +21,6 @@ if (urls.length === 0) {
 
 const child = spawn("serve", [distDir, "-l", `tcp://0.0.0.0:${port}`], {
 	stdio: "inherit",
-	shell: false,
 });
 
 child.on("exit", (code, signal) => {
